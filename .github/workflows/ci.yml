@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: '20'
       - name: Install backend dependencies
-        run: npm ci
+        run: npm ci --legacy-peer-deps
       - name: Check backend JS syntax
         run: node --check server.js
       - name: Install & build React client
