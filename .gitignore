@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Builds
+client/build/
+build/
+dist/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Databases & backups
+*.sqlite
+*.sqlite3
+*.db
+*.backup
+backups/
+backup-schedules/
+data/
+exports/
+uploads/
+
+# Logs & test artifacts
+logs/
+*.log
+playwright-report/
+test-results/
+
+# OS / IDE
+.vscode/
+.idea/
+.trae/
+.DS_Store
+Thumbs.db

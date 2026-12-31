@@ -1,0 +1,761 @@
+openapi: 3.0.3
+info:
+  title: BOM Management System API
+  description: |
+    Comprehensive API for cabinet manufacturing BOM (Bill of Materials) management.
+    
+    ## Features
+    - Cabinet manufacturing with 5 nesting algorithms
+    - Materials and inventory management
+    - BOM versioning and costing
+    - Order management and tracking
+    - Purchasing and supplier management
+    - Full accounting module
+    - HR and employee management
+    
+    ## Authentication
+    Most endpoints require JWT authentication. Include the token in the Authorization header:
+    ```
+    Authorization: Bearer <token>
+    ```
+  version: 1.0.0
+  contact:
+    name: API Support
+servers:
+  - url: http://localhost:3003/api
+    description: Development server
+  - url: /api
+    description: Production server
+
+tags:
+  - name: Auth
+    description: Authentication and user management
+  - name: Materials
+    description: Materials management
+  - name: BOMs
+    description: Bill of Materials management
+  - name: Orders
+    description: Order management
+  - name: Inventory
+    description: Inventory tracking
+  - name: Cabinets
+    description: Cabinet manufacturing
+  - name: CNC
+    description: CNC optimization and hardware placement
+  - name: Purchasing
+    description: Purchase orders and requisitions
+  - name: Accounting
+    description: Accounting and invoices
+  - name: HR
+    description: Human resources
+
+paths:
+  # ============ AUTH ============
+  /auth/login:
+    post:
+      tags: [Auth]
+      summary: User login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [username, password]
+              properties:
+                username:
+                  type: string
+                password:
+                  type: string
+      responses:
+        '200':
+          description: Login successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  token:
+                    type: string
+                  user:
+                    $ref: '#/components/schemas/User'
+        '401':
+          description: Invalid credentials
+
+  # ============ MATERIALS ============
+  /materials:
+    get:
+      tags: [Materials]
+      summary: List all materials
+      parameters:
+        - name: category_id
+          in: query
+          schema:
+            type: integer
+        - name: search
+          in: query
+          schema:
+            type: string
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 50
+        - name: offset
+          in: query
+          schema:
+            type: integer
+            default: 0
+      responses:
+        '200':
+          description: List of materials
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Material'
+    post:
+      tags: [Materials]
+      summary: Create a material
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MaterialCreate'
+      responses:
+        '201':
+          description: Material created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Material'
+
+  /materials/{id}:
+    get:
+      tags: [Materials]
+      summary: Get material by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Material details
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Material'
+        '404':
+          description: Material not found
+    put:
+      tags: [Materials]
+      summary: Update material
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MaterialCreate'
+      responses:
+        '200':
+          description: Material updated
+    delete:
+      tags: [Materials]
+      summary: Delete material
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Material deleted
+
+  /materials/{id}/price-history:
+    get:
+      tags: [Materials]
+      summary: Get price history
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Price history list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/PriceHistory'
+
+  # ============ BOMs ============
+  /boms:
+    get:
+      tags: [BOMs]
+      summary: List all BOMs
+      responses:
+        '200':
+          description: List of BOMs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/BOM'
+    post:
+      tags: [BOMs]
+      summary: Create a BOM
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/BOMCreate'
+      responses:
+        '201':
+          description: BOM created
+
+  /boms/{id}:
+    get:
+      tags: [BOMs]
+      summary: Get BOM with items
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: BOM details with items
+
+  /boms/{id}/versions:
+    get:
+      tags: [BOMs]
+      summary: Get BOM version history
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Version list
+    post:
+      tags: [BOMs]
+      summary: Create new version (snapshot)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Version created
+
+  /boms/{id}/cost:
+    get:
+      tags: [BOMs]
+      summary: Calculate BOM cost
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+        - name: include_labor
+          in: query
+          schema:
+            type: boolean
+        - name: include_overhead
+          in: query
+          schema:
+            type: boolean
+      responses:
+        '200':
+          description: Cost calculation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BOMCost'
+
+  # ============ ORDERS ============
+  /orders:
+    get:
+      tags: [Orders]
+      summary: List all orders
+      parameters:
+        - name: status
+          in: query
+          schema:
+            type: string
+            enum: [PENDING, IN_PROGRESS, COMPLETED, CANCELLED]
+      responses:
+        '200':
+          description: List of orders
+    post:
+      tags: [Orders]
+      summary: Create an order
+      responses:
+        '201':
+          description: Order created
+
+  /orders/{id}:
+    get:
+      tags: [Orders]
+      summary: Get order details
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Order details
+
+  # ============ INVENTORY ============
+  /inventory:
+    get:
+      tags: [Inventory]
+      summary: Get inventory levels
+      responses:
+        '200':
+          description: Inventory list
+
+  /inventory/low-stock:
+    get:
+      tags: [Inventory]
+      summary: Get low stock items
+      responses:
+        '200':
+          description: Low stock items
+
+  # ============ CABINETS ============
+  /cabinets/templates:
+    get:
+      tags: [Cabinets]
+      summary: List cabinet templates
+      responses:
+        '200':
+          description: Template list
+
+  /cabinets/instances:
+    get:
+      tags: [Cabinets]
+      summary: List cabinet instances
+      responses:
+        '200':
+          description: Instance list
+    post:
+      tags: [Cabinets]
+      summary: Create cabinet instance
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CabinetInstanceCreate'
+      responses:
+        '201':
+          description: Instance created
+
+  /cabinets/instances/{id}/explode:
+    post:
+      tags: [Cabinets]
+      summary: Explode cabinet into parts
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Parts generated
+
+  /cabinets/nesting:
+    post:
+      tags: [Cabinets]
+      summary: Run nesting optimization
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/NestingJob'
+      responses:
+        '200':
+          description: Nesting result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NestingResult'
+
+  /cabinets/nesting/compare:
+    post:
+      tags: [Cabinets]
+      summary: Compare all nesting algorithms
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/NestingJob'
+      responses:
+        '200':
+          description: Algorithm comparison
+
+  # ============ CNC ============
+  /cnc/hardware/calculate:
+    post:
+      tags: [CNC]
+      summary: Calculate hardware placements
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CabinetDimensions'
+      responses:
+        '200':
+          description: Hardware placements
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HardwarePlacements'
+
+  /cnc/cuts/optimize:
+    post:
+      tags: [CNC]
+      summary: Optimize cut sequence
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                placements:
+                  type: array
+                  items:
+                    $ref: '#/components/schemas/Placement'
+                sheetDimensions:
+                  $ref: '#/components/schemas/SheetDimensions'
+      responses:
+        '200':
+          description: Optimized sequence
+
+  /cnc/cuts/gcode:
+    post:
+      tags: [CNC]
+      summary: Generate G-code
+      responses:
+        '200':
+          description: G-code program
+          content:
+            text/plain:
+              schema:
+                type: string
+
+  # ============ ACCOUNTING ============
+  /accounting/accounts:
+    get:
+      tags: [Accounting]
+      summary: List accounts
+      responses:
+        '200':
+          description: Account list
+
+  /accounting/journal-entries:
+    get:
+      tags: [Accounting]
+      summary: List journal entries
+      responses:
+        '200':
+          description: Journal entry list
+    post:
+      tags: [Accounting]
+      summary: Create journal entry
+      responses:
+        '201':
+          description: Entry created
+
+  /accounting/invoices:
+    get:
+      tags: [Accounting]
+      summary: List invoices
+      responses:
+        '200':
+          description: Invoice list
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  schemas:
+    User:
+      type: object
+      properties:
+        id:
+          type: integer
+        username:
+          type: string
+        email:
+          type: string
+        role:
+          type: string
+
+    Material:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        description:
+          type: string
+        category_id:
+          type: integer
+        price:
+          type: number
+        unit:
+          type: string
+        stock_quantity:
+          type: number
+        reorder_point:
+          type: number
+        created_at:
+          type: string
+          format: date-time
+
+    MaterialCreate:
+      type: object
+      required: [name, price]
+      properties:
+        name:
+          type: string
+        description:
+          type: string
+        category_id:
+          type: integer
+        price:
+          type: number
+        unit:
+          type: string
+        stock_quantity:
+          type: number
+        reorder_point:
+          type: number
+
+    PriceHistory:
+      type: object
+      properties:
+        id:
+          type: integer
+        material_id:
+          type: integer
+        old_price:
+          type: number
+        new_price:
+          type: number
+        change_percent:
+          type: number
+        effective_date:
+          type: string
+          format: date
+
+    BOM:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        description:
+          type: string
+        total_cost:
+          type: number
+        version:
+          type: integer
+        created_at:
+          type: string
+          format: date-time
+
+    BOMCreate:
+      type: object
+      required: [name]
+      properties:
+        name:
+          type: string
+        description:
+          type: string
+
+    BOMCost:
+      type: object
+      properties:
+        bom_id:
+          type: integer
+        item_count:
+          type: integer
+        costs:
+          type: object
+          properties:
+            material:
+              type: number
+            labor:
+              type: number
+            overhead:
+              type: number
+            total:
+              type: number
+
+    CabinetInstanceCreate:
+      type: object
+      required: [template_id, name]
+      properties:
+        template_id:
+          type: integer
+        name:
+          type: string
+        width_mm:
+          type: number
+        height_mm:
+          type: number
+        depth_mm:
+          type: number
+
+    NestingJob:
+      type: object
+      required: [parts]
+      properties:
+        sheet_width_mm:
+          type: number
+          default: 2440
+        sheet_height_mm:
+          type: number
+          default: 1220
+        kerf_mm:
+          type: number
+          default: 3
+        algorithm:
+          type: string
+          enum: [guillotine, maxrects, skyline, ffd, genetic]
+        parts:
+          type: array
+          items:
+            type: object
+            properties:
+              id:
+                type: string
+              width:
+                type: number
+              height:
+                type: number
+              qty:
+                type: integer
+
+    NestingResult:
+      type: object
+      properties:
+        sheets:
+          type: array
+          items:
+            type: object
+        stats:
+          type: object
+          properties:
+            total_sheets:
+              type: integer
+            waste_pct:
+              type: number
+        svg:
+          type: string
+        algorithm:
+          type: string
+
+    CabinetDimensions:
+      type: object
+      properties:
+        width:
+          type: number
+        height:
+          type: number
+        depth:
+          type: number
+        doors:
+          type: array
+          items:
+            type: object
+        drawers:
+          type: array
+          items:
+            type: object
+        shelves:
+          type: integer
+
+    HardwarePlacements:
+      type: object
+      properties:
+        hinges:
+          type: array
+          items:
+            type: object
+        drawerSlides:
+          type: array
+          items:
+            type: object
+        handles:
+          type: array
+          items:
+            type: object
+        shelfPins:
+          type: array
+          items:
+            type: object
+        summary:
+          type: object
+
+    Placement:
+      type: object
+      properties:
+        x:
+          type: number
+        y:
+          type: number
+        width:
+          type: number
+        height:
+          type: number
+        name:
+          type: string
+
+    SheetDimensions:
+      type: object
+      properties:
+        width:
+          type: number
+        height:
+          type: number
+
+security:
+  - bearerAuth: []

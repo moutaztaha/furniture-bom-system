@@ -1,0 +1,28 @@
+{
+  "id": "schedule_1763015037187_7jptksxvq",
+  "name": "Monthly AR Statement",
+  "description": "Accounts Receivable subledger statement generated monthly",
+  "reportType": "subledger_ar",
+  "template": {
+    "format": "pdf"
+  },
+  "cronExpression": "0 8 1 * *",
+  "timezone": "UTC",
+  "active": false,
+  "delivery": {
+    "method": "file"
+  },
+  "filters": {
+    "customer_name": "Temp Client QA",
+    "mode": "functional"
+  },
+  "periodPreset": "previous_month",
+  "createdAt": "2025-11-13T06:23:57.187Z",
+  "createdBy": "system",
+  "lastRun": null,
+  "nextRun": "2025-11-13T06:24:57.190Z",
+  "runCount": 0,
+  "errorCount": 0,
+  "updatedBy": "system",
+  "updatedAt": "2025-11-13T10:12:09.583Z"
+}

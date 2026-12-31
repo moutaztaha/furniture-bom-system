@@ -1,0 +1,29 @@
+{
+  "id": "schedule_1763106850346_q8dzgw7oy",
+  "name": "Trial Balance Test",
+  "description": "Trial Balance export test schedule",
+  "reportType": "trial_balance",
+  "template": {
+    "templateId": "trial_balance_pdf",
+    "format": "pdf"
+  },
+  "cronExpression": "*/30 * * * *",
+  "timezone": "UTC",
+  "active": true,
+  "delivery": {
+    "method": "file"
+  },
+  "filters": {
+    "from": "1970-01-01T00:00:00.000Z",
+    "currency": "EGP",
+    "to": "2025-11-14T07:54:10.1585026Z",
+    "mode": "functional"
+  },
+  "periodPreset": null,
+  "createdAt": "2025-11-14T07:54:10.346Z",
+  "createdBy": "system",
+  "lastRun": "2026-05-01T11:00:00.027Z",
+  "nextRun": "2026-05-01T11:01:00.027Z",
+  "runCount": 230,
+  "errorCount": 230
+}

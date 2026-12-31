@@ -1,0 +1,32 @@
+{
+  "name": "Materials Report",
+  "description": "Professional PDF report with charts and analysis",
+  "type": "materials",
+  "format": "pdf",
+  "layout": "portrait",
+  "sections": [
+    {
+      "type": "header",
+      "title": "Materials Inventory Report",
+      "subtitle": "Generated on {date}",
+      "logo": true
+    },
+    {
+      "type": "summary",
+      "title": "Summary Statistics",
+      "metrics": ["total_materials", "total_categories", "average_cost", "total_value"]
+    },
+    {
+      "type": "table",
+      "title": "Materials List",
+      "columns": ["name", "category_name", "current_cost", "purchase_unit"],
+      "pageBreak": true
+    },
+    {
+      "type": "chart",
+      "title": "Cost Distribution by Category",
+      "chartType": "pie",
+      "data": "cost_by_category"
+    }
+  ]
+}

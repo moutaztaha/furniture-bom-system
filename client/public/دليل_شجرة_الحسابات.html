@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل شجرة الحسابات — نظام ERP</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+            background: #f5f7fa;
+            color: #1a1a2e;
+            line-height: 1.8;
+            direction: rtl;
+        }
+
+        .no-print {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            display: flex;
+            gap: 10px;
+        }
+
+        .no-print button {
+            padding: 12px 28px;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .btn-pdf {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+        }
+
+        .btn-pdf:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(231,76,60,0.4); }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 30px;
+            background: white;
+            min-height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 22px;
+            color: #2c3e50;
+            margin: 30px 0 15px;
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #3498db15, #2ecc7115);
+            border-right: 4px solid #3498db;
+            border-radius: 0 8px 8px 0;
+        }
+
+        h3 {
+            font-size: 16px;
+            color: #34495e;
+            margin: 20px 0 8px;
+            padding: 8px 12px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h3 .badge {
+            font-size: 12px;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        .badge-auto {
+            background: #27ae6020;
+            color: #27ae60;
+            border: 1px solid #27ae6050;
+        }
+
+        .badge-manual {
+            background: #e67e2220;
+            color: #e67e22;
+            border: 1px solid #e67e2250;
+        }
+
+        .account-desc {
+            padding: 8px 15px;
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0 20px;
+            font-size: 13px;
+        }
+
+        thead th {
+            background: #34495e;
+            color: white;
+            padding: 10px 12px;
+            text-align: right;
+            font-weight: 600;
+        }
+
+        tbody td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        tbody tr:nth-child(even) { background: #f8f9fa; }
+        tbody tr:hover { background: #ebf5fb; }
+
+        .note {
+            padding: 12px 15px;
+            background: #ebf5fb;
+            border-right: 3px solid #3498db;
+            border-radius: 0 6px 6px 0;
+            margin: 10px 0 20px;
+            font-size: 13px;
+            color: #2c3e50;
+        }
+
+        .tip {
+            padding: 12px 15px;
+            background: #eafaf1;
+            border-right: 3px solid #27ae60;
+            border-radius: 0 6px 6px 0;
+            margin: 10px 0 20px;
+            font-size: 13px;
+            color: #1e8449;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid #e0e0e0;
+            margin: 15px 0;
+        }
+
+        .summary-section {
+            margin-top: 30px;
+        }
+
+        .summary-section h2 {
+            border-right-color: #e74c3c;
+            background: linear-gradient(135deg, #e74c3c10, #f39c1210);
+        }
+
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white; }
+            .container { padding: 20px; max-width: 100%; }
+            h2 { break-after: avoid; }
+            h3 { break-after: avoid; }
+            table { break-inside: avoid; }
+            .note, .tip { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="no-print">
+    <button class="btn-pdf" onclick="window.print()">📄 حفظ كـ PDF</button>
+</div>
+
+<div class="container">
+    <h1>📊 دليل شجرة الحسابات</h1>
+    <p class="subtitle">نظام إدارة الإنتاج والمخزون — دليل شامل للحسابات مع التسجيل التلقائي واليدوي</p>
+
+    <!-- ==================== الأصول ==================== -->
+    <h2>🏦 الأصول (1xxx)</h2>
+
+    <h3>
+        <span>1000 — النقدية والبنك</span>
+        <span class="badge badge-manual">✍️ يدوي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> الحسابات البنكية للشركة والنقد في الصندوق.</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>تحصيل من عميل</td><td>✍️ قيد يدوي: مدين 1000 / دائن 1200 (ذمم مدينة)</td></tr>
+            <tr><td>دائن (−)</td><td>دفع لمورد</td><td>✍️ قيد يدوي: مدين 2001 (ذمم دائنة) / دائن 1000</td></tr>
+            <tr><td>دائن (−)</td><td>دفع رواتب</td><td>✍️ قيد يدوي: مدين 2100 (رواتب مستحقة) / دائن 1000</td></tr>
+        </tbody>
+    </table>
+    <div class="tip">💡 هذا أكثر قيد يدوي شيوعاً — كل عملية دفع أو تحصيل تمر من خلال هذا الحساب.</div>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1100 — صندوق المصروفات النثرية</span>
+        <span class="badge badge-manual">✍️ يدوي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> صندوق نقدي صغير للمصاريف اليومية البسيطة (قرطاسية، قهوة، إصلاحات صغيرة).</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>تعبئة الصندوق</td><td>✍️ مدين 1100 / دائن 1000 (البنك)</td></tr>
+            <tr><td>دائن (−)</td><td>شراء مستلزمات مكتبية</td><td>✍️ مدين 6800 (مستلزمات مكتبية) / دائن 1100</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1200 — الذمم المدينة (حسابات العملاء)</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> المبالغ المستحقة من العملاء مقابل فواتير البيع.</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> ترحيل فاتورة مبيعات ← فواتير المبيعات > ترحيل</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>ترحيل فاتورة مبيعات</td><td>🤖 تلقائي: مدين 1200 / دائن 4001 (الإيرادات)</td></tr>
+            <tr><td>دائن (−)</td><td>تحصيل من العميل</td><td>✍️ قيد يدوي: مدين 1000 (النقد) / دائن 1200</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1300 — مخزون المواد الخام</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> قيمة المواد الخام في المستودع (خشب، MDF، إكسسوارات، حواف).</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> استلام بضاعة، صرف مواد للإنتاج، ترحيل فاتورة مبيعات، جرد دوري</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>استلام بضاعة (أمر شراء)</td><td>🤖 تلقائي: مدين 1300 / دائن 1350 (تسوية)</td></tr>
+            <tr><td>دائن (−)</td><td>صرف مواد للإنتاج</td><td>🤖 تلقائي: مدين 1400 (تحت التشغيل) / دائن 1300</td></tr>
+            <tr><td>دائن (−)</td><td>تكلفة البضاعة المباعة</td><td>🤖 تلقائي: مدين 5001 (ت.ب.م) / دائن 1300</td></tr>
+            <tr><td>كلاهما</td><td>فروق الجرد الدوري</td><td>🤖 تلقائي: مع حساب 5500 (تسوية مخزون)</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1310 — مخزون المنتجات التامة</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> قيمة المنتجات المكتملة الجاهزة للبيع (الخزائن المصنعة).</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>اكتمال الإنتاج</td><td>🤖 تلقائي: مدين 1310 / دائن 1400 (تحت التشغيل)</td></tr>
+            <tr><td>دائن (−)</td><td>بيع / تسليم</td><td>🤖 تلقائي: مدين 5001 (ت.ب.م) / دائن 1310</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1320 — مخزون العدد الاستهلاكية</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> ريش CNC، شفرات المنشار، لقم الحفر — أدوات تُستهلك أثناء الإنتاج.</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>شراء عدد</td><td>🤖 تلقائي عبر استلام البضاعة</td></tr>
+            <tr><td>دائن (−)</td><td>صرف عدد للماكينة</td><td>🤖 تلقائي: مدين 6310 (مصروف عدد) / دائن 1320</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1330 — مخزون مستلزمات الصيانة</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> زيوت، شحوم، مواد تنظيف، سيور — مستلزمات صيانة الماكينات.</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>شراء مستلزمات صيانة</td><td>🤖 تلقائي عبر استلام البضاعة</td></tr>
+            <tr><td>دائن (−)</td><td>صرف للصيانة</td><td>🤖 تلقائي: مدين 6400 (مصروف صيانة) / دائن 1330</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1350 — حساب تسوية الاستلام / الفاتورة (GR/IR)</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> حساب مؤقت يربط بين استلام البضاعة واستلام فاتورة المورد.</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>دائن (−)</td><td>استلام بضاعة</td><td>🤖 تلقائي: مدين 1300 (مخزون) / دائن 1350</td></tr>
+            <tr><td>مدين (+)</td><td>ترحيل فاتورة المورد</td><td>🤖 تلقائي: مدين 1350 / دائن 2001 (ذمم دائنة)</td></tr>
+        </tbody>
+    </table>
+    <div class="note">📌 عندما يكون الرصيد صفراً = جميع البضائع المستلمة تم تسجيل فواتيرها. أي رصيد متبقي يعني وجود بضاعة بدون فاتورة أو العكس.</div>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1400 — إنتاج تحت التشغيل (WIP)</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> قيمة المواد والعمالة المستخدمة حالياً في الإنتاج (لم تنته بعد).</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>صرف مواد للإنتاج</td><td>🤖 تلقائي: مدين 1400 / دائن 1300 (مواد خام)</td></tr>
+            <tr><td>دائن (−)</td><td>اكتمال الإنتاج</td><td>🤖 تلقائي: مدين 1310 (منتجات تامة) / دائن 1400</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1500 / 1510 / 1520 — الأصول الثابتة</span>
+        <span class="badge badge-manual">✍️ يدوي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> الأصول طويلة الأجل مثل ماكينات CNC، ماكينات حفاف، أثاث المكتب.</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>شراء ماكينة</td><td>✍️ مدين 1510 / دائن 1000 (نقد) أو 2001 (ذمم دائنة)</td></tr>
+            <tr><td>دائن (−)</td><td>بيع / استبعاد</td><td>✍️ قيد يدوي</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>1600 — مجمع الإهلاك</span>
+        <span class="badge badge-manual">✍️ يدوي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> إجمالي الإهلاك المحمّل على الأصول الثابتة (يقلل قيمة الأصل).</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>دائن (+)</td><td>إهلاك شهري</td><td>✍️ مدين 6700 (مصروف إهلاك) / دائن 1600</td></tr>
+        </tbody>
+    </table>
+
+    <!-- ==================== الالتزامات ==================== -->
+    <h2>📋 الالتزامات (2xxx)</h2>
+
+    <h3>
+        <span>2001 — الذمم الدائنة (حسابات الموردين)</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> المبالغ المستحقة للموردين مقابل فواتير الشراء.</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>دائن (+)</td><td>ترحيل فاتورة شراء</td><td>🤖 تلقائي: مدين 1350 (تسوية) / دائن 2001</td></tr>
+            <tr><td>مدين (−)</td><td>دفع للمورد</td><td>✍️ مدين 2001 / دائن 1000 (نقد)</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>2100 — الرواتب المستحقة</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> الرواتب المستحقة للموظفين بعد ترحيل كشف الرواتب وقبل الدفع.</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> الموارد البشرية > كشف الرواتب > ترحيل</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>دائن (+)</td><td>ترحيل كشف الرواتب</td><td>🤖 تلقائي: مدين 6100 (مصروف رواتب) / دائن 2100</td></tr>
+            <tr><td>مدين (−)</td><td>صرف الرواتب</td><td>✍️ مدين 2100 / دائن 1000 (نقد)</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>2110 — ضرائب محتجزة</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> ضريبة الدخل المخصومة من رواتب الموظفين حتى يتم توريدها للجهة الحكومية.</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>دائن (+)</td><td>ترحيل كشف الرواتب</td><td>🤖 تلقائي: ضمن قيد الرواتب</td></tr>
+            <tr><td>مدين (−)</td><td>توريد الضرائب للحكومة</td><td>✍️ مدين 2110 / دائن 1000 (نقد)</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>2200 — تأمينات اجتماعية مستحقة</span>
+        <span class="badge badge-manual">✍️ يدوي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> حصة التأمينات الاجتماعية المستحقة للجهات الحكومية.</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>دائن (+)</td><td>تسجيل التأمينات</td><td>✍️ مدين 6110 (مصروف تأمينات) / دائن 2200</td></tr>
+            <tr><td>مدين (−)</td><td>سداد للحكومة</td><td>✍️ مدين 2200 / دائن 1000</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>2300 — ضريبة القيمة المضافة المستحقة</span>
+        <span class="badge badge-manual">✍️ يدوي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> ضريبة القيمة المضافة المحصلة على المبيعات والمستحقة للجهة الضريبية.</p>
+
+    <hr class="divider">
+
+    <h3>
+        <span>2400 — مصروفات مستحقة</span>
+        <span class="badge badge-manual">✍️ يدوي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> مصروفات تمت ولم يتم دفعها بعد (كهرباء مستحقة، إيجار مستحق).</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>دائن (+)</td><td>استحقاق المصروف</td><td>✍️ مدين 6600 (كهرباء) / دائن 2400</td></tr>
+            <tr><td>مدين (−)</td><td>سداد الفاتورة</td><td>✍️ مدين 2400 / دائن 1000</td></tr>
+        </tbody>
+    </table>
+
+    <!-- ==================== حقوق الملكية ==================== -->
+    <h2>💰 حقوق الملكية (3xxx)</h2>
+
+    <h3>
+        <span>3000 — رأس مال المالك</span>
+        <span class="badge badge-manual">✍️ يدوي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> استثمار المالك في المنشأة. يُستخدم عند تأسيس الشركة أو ضخ رأس مال إضافي.</p>
+
+    <hr class="divider">
+
+    <h3>
+        <span>3100 — الأرباح المحتجزة</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> الأرباح المتراكمة. يُسجل تلقائياً عند إقفال الفترة المحاسبية في نهاية السنة.</p>
+
+    <!-- ==================== الإيرادات ==================== -->
+    <h2>📈 الإيرادات (4xxx)</h2>
+
+    <h3>
+        <span>4001 — إيرادات المبيعات</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> الدخل من بيع الخزائن والمنتجات.</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> فواتير المبيعات > ترحيل الفاتورة</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>دائن (+)</td><td>ترحيل فاتورة مبيعات</td><td>🤖 تلقائي: مدين 1200 (ذمم مدينة) / دائن 4001</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3><span>4100 — إيرادات خدمات</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> دخل من خدمات التركيب والتصميم وغيرها.</p>
+
+    <h3><span>4200 — إيرادات أخرى</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> دخل متنوع (بيع خردة، فوائد بنكية، إلخ).</p>
+
+    <h3><span>4300 — خصومات ممنوحة</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> حساب مقابل الإيرادات — يخفض إجمالي الإيرادات عند منح خصم للعميل.</p>
+
+    <!-- ==================== تكلفة البضاعة المباعة ==================== -->
+    <h2>🏭 تكلفة البضاعة المباعة (5xxx)</h2>
+
+    <h3>
+        <span>5001 — تكلفة البضاعة المباعة (ت.ب.م)</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> التكلفة المباشرة للمواد المستخدمة في المنتجات التي تم بيعها.</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> ترحيل فاتورة مبيعات</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>ترحيل فاتورة مبيعات</td><td>🤖 تلقائي: مدين 5001 / دائن 1300 (مخزون)</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="divider">
+
+    <h3>
+        <span>5500 — تسوية المخزون</span>
+        <span class="badge badge-auto">🤖 تلقائي</span>
+    </h3>
+    <p class="account-desc"><strong>ما هو:</strong> فروق الجرد الدوري (زيادة أو نقص).</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> المخزون > الجرد الدوري > تطبيق</p>
+    <table>
+        <thead><tr><th>الاتجاه</th><th>المعاملة</th><th>الطريقة</th></tr></thead>
+        <tbody>
+            <tr><td>مدين (+)</td><td>عجز في الجرد</td><td>🤖 تلقائي: مدين 5500 / دائن 1300</td></tr>
+            <tr><td>دائن (−)</td><td>فائض في الجرد</td><td>🤖 تلقائي: مدين 1300 / دائن 5500</td></tr>
+        </tbody>
+    </table>
+
+    <!-- ==================== المصروفات ==================== -->
+    <h2>💸 المصروفات (6xxx)</h2>
+
+    <h3><span>6100 — مصروف الرواتب</span><span class="badge badge-auto">🤖 تلقائي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> إجمالي مصروف الرواتب لجميع الموظفين.</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> الموارد البشرية > كشف الرواتب > ترحيل</p>
+
+    <hr class="divider">
+
+    <h3><span>6110 — مصروف التأمينات الاجتماعية</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> حصة صاحب العمل من التأمينات الاجتماعية.</p>
+
+    <hr class="divider">
+
+    <h3><span>6200 — مصروف عمالة مباشرة</span><span class="badge badge-auto">🤖 تلقائي (عبر BOM)</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> تكلفة العمالة المضمنة في عمليات الـ BOM (وقت التجميع). تتحول إلى ت.ب.م عند ترحيل الفاتورة.</p>
+
+    <hr class="divider">
+
+    <h3><span>6300 — مصاريف تصنيع غير مباشرة</span><span class="badge badge-auto">🤖 تلقائي (عبر BOM)</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> تكلفة وقت الماكينات والمصاريف العامة المضمنة في عمليات الـ BOM. تتحول إلى ت.ب.م عند ترحيل الفاتورة.</p>
+
+    <hr class="divider">
+
+    <h3><span>6310 — مصروف العدد الاستهلاكية</span><span class="badge badge-auto">🤖 تلقائي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> ريش CNC وشفرات مستهلكة أثناء الإنتاج.</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> طلبات المواد > صرف (نوع: عدد)</p>
+
+    <hr class="divider">
+
+    <h3><span>6400 — مصروف صيانة الماكينات</span><span class="badge badge-auto">🤖 تلقائي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> مواد الصيانة المستهلكة (زيوت، شحوم، سيور).</p>
+    <p class="account-desc"><strong>يُفعل تلقائياً عند:</strong> طلبات المواد > صرف (نوع: صيانة)</p>
+
+    <hr class="divider">
+
+    <h3><span>6500 — مصروف الإيجار</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> إيجار المصنع والمكتب الشهري.</p>
+
+    <h3><span>6600 — مصروف المرافق</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> فواتير الكهرباء والمياه والغاز.</p>
+
+    <h3><span>6700 — مصروف الإهلاك</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> قسط الإهلاك الشهري على الأصول الثابتة.</p>
+
+    <h3><span>6800 — مصروف مستلزمات مكتبية</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> ورق، حبر طابعة، قرطاسية.</p>
+
+    <h3><span>6900 — مصروفات متنوعة</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> مصروفات لا تندرج تحت تصنيف آخر.</p>
+
+    <h3><span>6950 — عمولات ومصاريف بنكية</span><span class="badge badge-manual">✍️ يدوي</span></h3>
+    <p class="account-desc"><strong>ما هو:</strong> رسوم التحويل البنكي، رسوم البطاقات، رسوم سنوية.</p>
+
+    <!-- ==================== الملخص ==================== -->
+    <div class="summary-section">
+        <h2>📊 ملخص: الحسابات التلقائية مقابل اليدوية</h2>
+
+        <h3 style="background: #27ae6015; border-right: 3px solid #27ae60;">🤖 الحسابات ذات القيد التلقائي (16 حساب)</h3>
+        <table>
+            <thead><tr><th>العملية المحفزة</th><th>الحسابات المتأثرة</th><th>مكان التنفيذ في النظام</th></tr></thead>
+            <tbody>
+                <tr><td>ترحيل فاتورة مبيعات</td><td>1200 ذمم مدينة ، 4001 إيرادات ، 5001 ت.ب.م ، 1300 مخزون</td><td>المبيعات > فواتير المبيعات > ترحيل</td></tr>
+                <tr><td>صرف مواد للإنتاج</td><td>1400 تحت التشغيل ، 1300 مواد خام</td><td>المخزون > طلبات المواد > صرف</td></tr>
+                <tr><td>صرف عدد استهلاكية</td><td>6310 مصروف عدد ، 1320 مخزون عدد</td><td>المخزون > طلبات المواد > صرف</td></tr>
+                <tr><td>صرف مستلزمات صيانة</td><td>6400 مصروف صيانة ، 1330 مخزون صيانة</td><td>المخزون > طلبات المواد > صرف</td></tr>
+                <tr><td>استلام بضاعة (أمر شراء)</td><td>1300 مخزون ، 1350 تسوية</td><td>المخزون > استلام بضاعة</td></tr>
+                <tr><td>ترحيل فاتورة شراء</td><td>1350 تسوية ، 2001 ذمم دائنة</td><td>المشتريات > ترحيل فاتورة</td></tr>
+                <tr><td>ترحيل كشف الرواتب</td><td>6100 رواتب ، 2100 رواتب مستحقة ، 2110 ضرائب</td><td>المالية > الموارد البشرية > ترحيل</td></tr>
+                <tr><td>تطبيق الجرد الدوري</td><td>5500 تسوية مخزون ، 1300 مخزون</td><td>المخزون > الجرد الدوري > تطبيق</td></tr>
+                <tr><td>اكتمال الإنتاج</td><td>1310 منتجات تامة ، 1400 تحت التشغيل</td><td>التصنيع > الإنتاج</td></tr>
+            </tbody>
+        </table>
+
+        <h3 style="background: #e67e2215; border-right: 3px solid #e67e22;">✍️ الحسابات التي تحتاج قيد يدوي (18 حساب)</h3>
+        <table>
+            <thead><tr><th>الحساب</th><th>الدورية المعتادة</th><th>نمط القيد الشائع</th></tr></thead>
+            <tbody>
+                <tr><td>1000 النقدية والبنك</td><td>يومي</td><td>تحصيل من عميل / دفع لمورد</td></tr>
+                <tr><td>1100 المصروفات النثرية</td><td>أسبوعي</td><td>مصاريف نقدية صغيرة</td></tr>
+                <tr><td>1500-1520 الأصول الثابتة</td><td>نادر</td><td>شراء / بيع معدات</td></tr>
+                <tr><td>1600 مجمع الإهلاك</td><td>شهري</td><td>قسط الإهلاك الشهري</td></tr>
+                <tr><td>2200 تأمينات اجتماعية</td><td>شهري</td><td>تسجيل حصة صاحب العمل</td></tr>
+                <tr><td>2300 ضريبة القيمة المضافة</td><td>شهري</td><td>ضريبة على المبيعات</td></tr>
+                <tr><td>2400 مصروفات مستحقة</td><td>شهري</td><td>فواتير لم تسدد</td></tr>
+                <tr><td>3000 رأس المال</td><td>نادر</td><td>ضخ رأس مال</td></tr>
+                <tr><td>4100 إيرادات خدمات</td><td>حسب الحاجة</td><td>أعمال تركيب</td></tr>
+                <tr><td>4200 إيرادات أخرى</td><td>حسب الحاجة</td><td>بيع خردة</td></tr>
+                <tr><td>4300 خصومات ممنوحة</td><td>حسب الحاجة</td><td>خصم للعميل</td></tr>
+                <tr><td>6110 مصروف تأمينات</td><td>شهري</td><td>حصة صاحب العمل</td></tr>
+                <tr><td>6500 إيجار</td><td>شهري</td><td>إيجار المصنع</td></tr>
+                <tr><td>6600 مرافق</td><td>شهري</td><td>كهرباء / مياه / غاز</td></tr>
+                <tr><td>6700 إهلاك</td><td>شهري</td><td>إهلاك الأصول الثابتة</td></tr>
+                <tr><td>6800 مستلزمات مكتبية</td><td>حسب الحاجة</td><td>ورق، حبر طابعة</td></tr>
+                <tr><td>6900 مصروفات متنوعة</td><td>حسب الحاجة</td><td>مصاريف أخرى</td></tr>
+                <tr><td>6950 مصاريف بنكية</td><td>شهري</td><td>رسوم البنك</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+    <p style="text-align: center; color: #999; font-size: 12px; margin-top: 30px; border-top: 1px solid #eee; padding-top: 15px;">
+        نظام إدارة الإنتاج والمخزون — تم الإنشاء بتاريخ 4 مارس 2026
+    </p>
+</div>
+
+</body>
+</html>

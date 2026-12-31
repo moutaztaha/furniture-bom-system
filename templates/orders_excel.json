@@ -1,0 +1,34 @@
+{
+  "name": "Orders Workbook",
+  "description": "Comprehensive orders report with supplier analysis",
+  "type": "orders",
+  "format": "excel",
+  "sheets": [
+    {
+      "name": "Orders",
+      "headers": [
+        "Order ID", "Order Date", "Supplier", "Status", "Material", 
+        "Quantity", "Unit Price", "Total Price", "Expected Delivery"
+      ],
+      "fields": [
+        "order_id", "order_date", "supplier", "status", "material_name",
+        "quantity", "unit_price", "total_price", "expected_delivery"
+      ]
+    },
+    {
+      "name": "Supplier Analysis",
+      "headers": ["Supplier", "Total Orders", "Total Value", "Average Delivery Time"],
+      "fields": ["supplier", "order_count", "total_value", "avg_delivery_time"]
+    }
+  ],
+  "formatting": {
+    "currency": ["unit_price", "total_price", "total_value"],
+    "date": ["order_date", "expected_delivery"],
+    "number": ["quantity", "order_count"],
+    "styles": {
+      "header": { "bold": true, "backgroundColor": "#2E8B57", "fontColor": "#FFFFFF" },
+      "currency": { "numberFormat": "$#,##0.00" },
+      "date": { "numberFormat": "mm/dd/yyyy" }
+    }
+  }
+}

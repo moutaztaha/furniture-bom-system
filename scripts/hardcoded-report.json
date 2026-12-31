@@ -1,0 +1,9600 @@
+{
+  "client\\src\\App.js": [
+    {
+      "line": 585,
+      "text": "Loading...",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\AccountLedger.js": [
+    {
+      "line": 85,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 88,
+      "text": "Period",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 91,
+      "text": "Account Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 92,
+      "text": "e.g. 1200",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 95,
+      "text": "Load",
+      "type": "JSX Text"
+    },
+    {
+      "line": 110,
+      "text": "Load More",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\AgedPayables.js": [
+    {
+      "line": 120,
+      "text": "Terms (days)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 122,
+      "text": "Summary",
+      "type": "JSX Text"
+    },
+    {
+      "line": 123,
+      "text": "Per Invoice",
+      "type": "JSX Text"
+    },
+    {
+      "line": 125,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 126,
+      "text": "Export CSV",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\AgedReceivables.js": [
+    {
+      "line": 79,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 80,
+      "text": "Export CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 101,
+      "text": "Totals",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\BalanceSheet.js": [
+    {
+      "line": 64,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 67,
+      "text": "As Of",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 71,
+      "text": "Load",
+      "type": "JSX Text"
+    },
+    {
+      "line": 81,
+      "text": "Assets",
+      "type": "JSX Text"
+    },
+    {
+      "line": 83,
+      "text": "Fixed Assets",
+      "type": "JSX Text"
+    },
+    {
+      "line": 84,
+      "text": "Current Assets",
+      "type": "JSX Text"
+    },
+    {
+      "line": 85,
+      "text": "Intangible Assets",
+      "type": "JSX Text"
+    },
+    {
+      "line": 86,
+      "text": "Other Assets",
+      "type": "JSX Text"
+    },
+    {
+      "line": 88,
+      "text": "Liabilities",
+      "type": "JSX Text"
+    },
+    {
+      "line": 89,
+      "text": "Current Liabilities",
+      "type": "JSX Text"
+    },
+    {
+      "line": 90,
+      "text": "Long Term Liabilities",
+      "type": "JSX Text"
+    },
+    {
+      "line": 91,
+      "text": "Other Liabilities",
+      "type": "JSX Text"
+    },
+    {
+      "line": 93,
+      "text": "Equity",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\BankReconciliation.js": [
+    {
+      "line": 161,
+      "text": "View",
+      "type": "JSX Text"
+    },
+    {
+      "line": 218,
+      "text": "New Statement",
+      "type": "JSX Text"
+    },
+    {
+      "line": 219,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 220,
+      "text": "Template",
+      "type": "JSX Text"
+    },
+    {
+      "line": 221,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 222,
+      "text": "Export",
+      "type": "JSX Text"
+    },
+    {
+      "line": 235,
+      "text": "Create Bank Statement",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 241,
+      "text": "Bank Account Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 242,
+      "text": "Leave blank to use settings",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 244,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 247,
+      "text": "Start Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 250,
+      "text": "End Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 253,
+      "text": "Opening Balance",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 256,
+      "text": "Closing Balance",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 267,
+      "text": "Close",
+      "type": "JSX Text"
+    },
+    {
+      "line": 276,
+      "text": "Lines",
+      "type": "JSX Text"
+    },
+    {
+      "line": 284,
+      "text": "Yes",
+      "type": "JSX Text"
+    },
+    {
+      "line": 284,
+      "text": "No",
+      "type": "JSX Text"
+    },
+    {
+      "line": 291,
+      "text": "Add Line",
+      "type": "JSX Text"
+    },
+    {
+      "line": 293,
+      "text": "Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 296,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 299,
+      "text": "Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 302,
+      "text": "Reference",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 306,
+      "text": "Add",
+      "type": "JSX Text"
+    },
+    {
+      "line": 310,
+      "text": "Import CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 311,
+      "text": "CSV format: date,description,amount,reference. Header optional.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 312,
+      "text": "Paste CSV here...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 314,
+      "text": "Clear",
+      "type": "JSX Text"
+    },
+    {
+      "line": 315,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 318,
+      "text": "Unmatched Lines",
+      "type": "JSX Text"
+    },
+    {
+      "line": 329,
+      "text": "Entry ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 330,
+      "text": "Match",
+      "type": "JSX Text"
+    },
+    {
+      "line": 340,
+      "text": "Select a statement to view details",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\CashFlow.js": [
+    {
+      "line": 73,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 76,
+      "text": "Period",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 80,
+      "text": "Load",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\ChartOfAccounts.js": [
+    {
+      "line": 157,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 159,
+      "text": "Deactivate this account?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 160,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 171,
+      "text": "Add Account",
+      "type": "JSX Text"
+    },
+    {
+      "line": 172,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 175,
+      "text": "Template",
+      "type": "JSX Text"
+    },
+    {
+      "line": 177,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 179,
+      "text": "Export",
+      "type": "JSX Text"
+    },
+    {
+      "line": 193,
+      "text": "Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 194,
+      "text": "e.g. 1000",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 197,
+      "text": "Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 198,
+      "text": "e.g. Cash",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 200,
+      "text": "Type",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\accounting\\InvoicePosting.js": [
+    {
+      "line": 31,
+      "text": "Receipt ID",
+      "type": "JSX Text"
+    },
+    {
+      "line": 33,
+      "text": "Post Invoice",
+      "type": "JSX Text"
+    },
+    {
+      "line": 36,
+      "text": "This reclassifies GRNI to AP for the full receipt amount at PO prices.",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\Invoices.js": [
+    {
+      "line": 325,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 326,
+      "text": "Post",
+      "type": "JSX Text"
+    },
+    {
+      "line": 327,
+      "text": "Void this invoice?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 328,
+      "text": "Void",
+      "type": "JSX Text"
+    },
+    {
+      "line": 339,
+      "text": "New Invoice",
+      "type": "JSX Text"
+    },
+    {
+      "line": 340,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 343,
+      "text": "Template",
+      "type": "JSX Text"
+    },
+    {
+      "line": 345,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 347,
+      "text": "Export",
+      "type": "JSX Text"
+    },
+    {
+      "line": 354,
+      "text": "Filter status",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 366,
+      "text": "Filter supplier",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 373,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 374,
+      "text": "Export CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 387,
+      "text": "Supplier",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 390,
+      "text": "Receipt ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 391,
+      "text": "Related receipt (optional)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 393,
+      "text": "Invoice No",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 396,
+      "text": "Invoice Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 399,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 402,
+      "text": "Tax",
+      "type": "JSX Text"
+    },
+    {
+      "line": 404,
+      "text": "Tax Inclusive",
+      "type": "JSX Text"
+    },
+    {
+      "line": 406,
+      "text": "Tax Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 407,
+      "text": "e.g., VAT10",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 409,
+      "text": "Tax Rate (%)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 412,
+      "text": "Subtotal",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 415,
+      "text": "Total Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 418,
+      "text": "Tax Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 426,
+      "text": "Journal Entry Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 428,
+      "text": "Close",
+      "type": "JSX Text"
+    },
+    {
+      "line": 432,
+      "text": "Header",
+      "type": "JSX Text"
+    },
+    {
+      "line": 439,
+      "text": "Lines",
+      "type": "JSX Text"
+    },
+    {
+      "line": 454,
+      "text": "Loading...",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\LedgerSummary.js": [
+    {
+      "line": 60,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 63,
+      "text": "Period",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 66,
+      "text": "Code Prefix",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 67,
+      "text": "e.g. 1 for Assets",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 70,
+      "text": "Load",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\ManualJournal.js": [
+    {
+      "line": 149,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 160,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 163,
+      "text": "Posting Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 166,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 167,
+      "text": "e.g. Manual adjustment",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 171,
+      "text": "Add Line",
+      "type": "JSX Text"
+    },
+    {
+      "line": 176,
+      "text": "Post Journal",
+      "type": "JSX Text"
+    },
+    {
+      "line": 177,
+      "text": "Template",
+      "type": "JSX Text"
+    },
+    {
+      "line": 179,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 181,
+      "text": "Export",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\OutstandingSalesInvoices.js": [
+    {
+      "line": 55,
+      "text": "Filter by customer",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 56,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 57,
+      "text": "Export CSV",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\Payments.js": [
+    {
+      "line": 379,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 380,
+      "text": "Post",
+      "type": "JSX Text"
+    },
+    {
+      "line": 381,
+      "text": "Void this payment?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 382,
+      "text": "Void",
+      "type": "JSX Text"
+    },
+    {
+      "line": 393,
+      "text": "Record Payment",
+      "type": "JSX Text"
+    },
+    {
+      "line": 394,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 397,
+      "text": "Template",
+      "type": "JSX Text"
+    },
+    {
+      "line": 399,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 401,
+      "text": "Export",
+      "type": "JSX Text"
+    },
+    {
+      "line": 408,
+      "text": "Filter type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 419,
+      "text": "Filter status",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 431,
+      "text": "Filter supplier",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 438,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 439,
+      "text": "Export CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 452,
+      "text": "Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 456,
+      "text": "Supplier",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 460,
+      "text": "Customer Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 464,
+      "text": "Invoice ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 465,
+      "text": "Related invoice (optional)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 467,
+      "text": "Payment Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 470,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 473,
+      "text": "Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 476,
+      "text": "Method",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 477,
+      "text": "e.g. Bank transfer",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 479,
+      "text": "Reference",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 482,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 487,
+      "text": "Settle Invoices",
+      "type": "JSX Text"
+    },
+    {
+      "line": 497,
+      "text": "Auto allocate",
+      "type": "JSX Text"
+    },
+    {
+      "line": 547,
+      "text": "Max",
+      "type": "JSX Text"
+    },
+    {
+      "line": 574,
+      "text": "Journal Entry Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 576,
+      "text": "Close",
+      "type": "JSX Text"
+    },
+    {
+      "line": 580,
+      "text": "Header",
+      "type": "JSX Text"
+    },
+    {
+      "line": 587,
+      "text": "Lines",
+      "type": "JSX Text"
+    },
+    {
+      "line": 602,
+      "text": "Loading...",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\Periods.js": [
+    {
+      "line": 229,
+      "text": "Post Opening Balance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 230,
+      "text": "View Opening Journals",
+      "type": "JSX Text"
+    },
+    {
+      "line": 251,
+      "text": "Add Period",
+      "type": "JSX Text"
+    },
+    {
+      "line": 252,
+      "text": "Search name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 253,
+      "text": "Filter status",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 256,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 262,
+      "text": "Add Period",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 268,
+      "text": "Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 269,
+      "text": "e.g. FY2025 Q1",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 271,
+      "text": "Date Range",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 274,
+      "text": "Status",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 350,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 358,
+      "text": "Add Line",
+      "type": "JSX Text"
+    },
+    {
+      "line": 366,
+      "text": "Close",
+      "type": "JSX Text"
+    },
+    {
+      "line": 386,
+      "text": "Journal Entry Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 388,
+      "text": "Close",
+      "type": "JSX Text"
+    },
+    {
+      "line": 392,
+      "text": "Header",
+      "type": "JSX Text"
+    },
+    {
+      "line": 399,
+      "text": "Lines",
+      "type": "JSX Text"
+    },
+    {
+      "line": 414,
+      "text": "Loading...",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\ProfitLoss.js": [
+    {
+      "line": 60,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 63,
+      "text": "Period",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 67,
+      "text": "Load",
+      "type": "JSX Text"
+    },
+    {
+      "line": 78,
+      "text": "Revenue",
+      "type": "JSX Text"
+    },
+    {
+      "line": 81,
+      "text": "Expenses",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\accounting\\SalesInvoices.js": [
+    {
+      "line": 233,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 234,
+      "text": "Post",
+      "type": "JSX Text"
+    },
+    {
+      "line": 235,
+      "text": "Void this invoice?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 236,
+      "text": "Void",
+      "type": "JSX Text"
+    },
+    {
+      "line": 250,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 253,
+      "text": "Template",
+      "type": "JSX Text"
+    },
+    {
+      "line": 255,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 257,
+      "text": "Export",
+      "type": "JSX Text"
+    },
+    {
+      "line": 270,
+      "text": "Customer Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 273,
+      "text": "Invoice No",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 276,
+      "text": "Invoice Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 279,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 282,
+      "text": "Tax",
+      "type": "JSX Text"
+    },
+    {
+      "line": 284,
+      "text": "Tax Inclusive",
+      "type": "JSX Text"
+    },
+    {
+      "line": 286,
+      "text": "Tax Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 287,
+      "text": "e.g., VAT10",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 289,
+      "text": "Tax Rate (%)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 292,
+      "text": "Subtotal",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 295,
+      "text": "Total Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 298,
+      "text": "Tax Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 301,
+      "text": "Status",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\accounting\\Settings.js": [
+    {
+      "line": 130,
+      "text": "Account Mappings",
+      "type": "JSX Text"
+    },
+    {
+      "line": 134,
+      "text": "Inventory account code",
+      "type": "JSX Text"
+    },
+    {
+      "line": 138,
+      "text": "GRNI account code",
+      "type": "JSX Text"
+    },
+    {
+      "line": 142,
+      "text": "Issue expense account code",
+      "type": "JSX Text"
+    },
+    {
+      "line": 146,
+      "text": "Accounts Payable (AP) account code",
+      "type": "JSX Text"
+    },
+    {
+      "line": 150,
+      "text": "Accounts Receivable (AR) account code",
+      "type": "JSX Text"
+    },
+    {
+      "line": 154,
+      "text": "Bank/Cash account code",
+      "type": "JSX Text"
+    },
+    {
+      "line": 158,
+      "text": "Retained earnings account code",
+      "type": "JSX Text"
+    },
+    {
+      "line": 162,
+      "text": "Save Settings",
+      "type": "JSX Text"
+    },
+    {
+      "line": 163,
+      "text": "Reload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 167,
+      "text": "Payment Terms & Reminders",
+      "type": "JSX Text"
+    },
+    {
+      "line": 175,
+      "text": "Enable due reminders",
+      "type": "JSX Text"
+    },
+    {
+      "line": 184,
+      "text": "Save Settings",
+      "type": "JSX Text"
+    },
+    {
+      "line": 189,
+      "text": "Opening Balances",
+      "type": "JSX Text"
+    },
+    {
+      "line": 193,
+      "text": "Select period",
+      "type": "JSX Text"
+    },
+    {
+      "line": 196,
+      "text": "Choose period",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 213,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 217,
+      "text": "Add Row",
+      "type": "JSX Text"
+    },
+    {
+      "line": 218,
+      "text": "Post Opening Balance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 223,
+      "text": "Totals per currency",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\accounting\\TrialBalance.js": [
+    {
+      "line": 62,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 65,
+      "text": "Period",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 69,
+      "text": "Load",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\Accounting.js": [
+    {
+      "line": 200,
+      "text": "Loading...",
+      "type": "JSX Text"
+    },
+    {
+      "line": 221,
+      "text": "No entry found",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\AccountingSettingsPage.js": [
+    {
+      "line": 145,
+      "text": "Configure default GL account codes used by auto-generated journal entries",
+      "type": "JSX Text"
+    },
+    {
+      "line": 149,
+      "text": "How it works",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 150,
+      "text": "These account codes are used whenever the system auto-creates a Journal Entry (posting invoices, issuing materials, payroll, etc.). Change the GL code here to redirect the JE line to a different account.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 159,
+      "text": "Liabilities",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 164,
+      "text": "Expenses & COGS",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 169,
+      "text": "Revenue",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 175,
+      "text": "Other",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\AdvancedAnalytics.js": [
+    {
+      "line": 54,
+      "text": "Cross-module KPIs and factory performance overview",
+      "type": "JSX Text"
+    },
+    {
+      "line": 61,
+      "text": "WO Completion Rate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 68,
+      "text": "QC Pass Rate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 75,
+      "text": "Machine Utilization",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 82,
+      "text": "Delivery Rate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 92,
+      "text": "Total WOs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 93,
+      "text": "In Progress",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 94,
+      "text": "Completed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 95,
+      "text": "Total Units",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 96,
+      "text": "Urgent",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 97,
+      "text": "On Hold",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 103,
+      "text": "Inspections",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 104,
+      "text": "Passed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 105,
+      "text": "Failed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 106,
+      "text": "Open Defects",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 107,
+      "text": "Critical",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 108,
+      "text": "Rework",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 114,
+      "text": "Active WOs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 115,
+      "text": "Scheduled",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 116,
+      "text": "Unscheduled",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 117,
+      "text": "Total Machines",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 118,
+      "text": "Busy Machines",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 119,
+      "text": "Urgent Pending",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 125,
+      "text": "Total MOs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 126,
+      "text": "In Progress",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 127,
+      "text": "Breakdowns",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 128,
+      "text": "Downtime",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 129,
+      "text": "Maint Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 130,
+      "text": "Completed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 136,
+      "text": "Pending Deliveries",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 137,
+      "text": "In Transit",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 138,
+      "text": "Delivered",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 139,
+      "text": "Open Claims",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 140,
+      "text": "Avg Resolution",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 141,
+      "text": "Warranty Cost",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\AdvancedDashboard.js": [
+    {
+      "line": 224,
+      "text": "Loading advanced analytics...",
+      "type": "JSX Text"
+    },
+    {
+      "line": 233,
+      "text": "Analytics Error",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 254,
+      "text": "Total Material Value",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 272,
+      "text": "Monthly Growth",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 296,
+      "text": "Inventory Turnover",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 320,
+      "text": "Profitability Index",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 447,
+      "text": "Next Month Forecast",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 774,
+      "text": "Material Utilization",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 781,
+      "text": "Materials in Active Use",
+      "type": "JSX Text"
+    },
+    {
+      "line": 787,
+      "text": "Order Fulfillment Rate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 795,
+      "text": "Successfully Completed Orders",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\AssemblyInstructions.js": [
+    {
+      "line": 113,
+      "text": "Available Cabinets",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 122,
+      "text": "Instructions Ready",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 131,
+      "text": "Total Steps",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 140,
+      "text": "Assembly Instructions Generator",
+      "type": "JSX Text"
+    },
+    {
+      "line": 141,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 144,
+      "text": "Select a cabinet to generate step-by-step assembly instructions with parts and components lists.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 153,
+      "text": "Select a cabinet",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 189,
+      "text": "Cabinet",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 190,
+      "text": "Width",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 191,
+      "text": "Height",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 192,
+      "text": "Depth",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 198,
+      "text": "Assembly Steps",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\AuditLogs.js": [
+    {
+      "line": 325,
+      "text": "Changes",
+      "type": "JSX Text"
+    },
+    {
+      "line": 403,
+      "text": "Entity Type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 418,
+      "text": "Event Type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 433,
+      "text": "User ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 440,
+      "text": "Entity ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 481,
+      "text": "Audit Log Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 489,
+      "text": "Timestamp",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 495,
+      "text": "Event",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 500,
+      "text": "Entity Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 505,
+      "text": "Entity ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 508,
+      "text": "User ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 511,
+      "text": "IP Address",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 514,
+      "text": "Session ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 517,
+      "text": "Details",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 535,
+      "text": "Audit Statistics",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 545,
+      "text": "Total Events",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 551,
+      "text": "Events by Type",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 568,
+      "text": "Entities by Type",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 585,
+      "text": "Recent Activity",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\AutomationManager.jsx": [
+    {
+      "line": 211,
+      "text": "No executions yet",
+      "type": "JSX Text"
+    },
+    {
+      "line": 224,
+      "text": "Automation Center",
+      "type": "JSX Text"
+    },
+    {
+      "line": 249,
+      "text": "Active Workflows",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 256,
+      "text": "Total Executions",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 263,
+      "text": "Email Status",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 271,
+      "text": "Email Queue",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 305,
+      "text": "Email Configuration",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 309,
+      "text": "Email Not Configured",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 327,
+      "text": "Connected",
+      "type": "JSX Text"
+    },
+    {
+      "line": 344,
+      "text": "Email Templates",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 364,
+      "text": "Trigger an Event Manually",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 372,
+      "text": "Event Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 375,
+      "text": "Select event type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 384,
+      "text": "Event Data (JSON)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 407,
+      "text": "Create Workflow",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 414,
+      "text": "Workflow Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 415,
+      "text": "e.g., Low Stock Alert",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 418,
+      "text": "Trigger When",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 419,
+      "text": "Select trigger",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 426,
+      "text": "Action",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 427,
+      "text": "Select action",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 434,
+      "text": "Notification Severity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 436,
+      "text": "Info",
+      "type": "JSX Text"
+    },
+    {
+      "line": 437,
+      "text": "Warning",
+      "type": "JSX Text"
+    },
+    {
+      "line": 438,
+      "text": "Error",
+      "type": "JSX Text"
+    },
+    {
+      "line": 439,
+      "text": "Success",
+      "type": "JSX Text"
+    },
+    {
+      "line": 443,
+      "text": "Notification Title",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 444,
+      "text": "e.g., Low Stock: {materialName}",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 447,
+      "text": "Notification Message",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 448,
+      "text": "e.g., {materialName} is below reorder point",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 455,
+      "text": "Send Test Email",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 461,
+      "text": "Recipient Email",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 462,
+      "text": "test@example.com",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 465,
+      "text": "Subject",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 466,
+      "text": "Test Email from BOM System",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 469,
+      "text": "Message",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 470,
+      "text": "This is a test email...",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\BackupManager.js": [
+    {
+      "line": 261,
+      "text": "Download",
+      "type": "JSX Text"
+    },
+    {
+      "line": 271,
+      "text": "Restore",
+      "type": "JSX Text"
+    },
+    {
+      "line": 388,
+      "text": "Local Only",
+      "type": "JSX Text"
+    },
+    {
+      "line": 397,
+      "text": "Edit Schedule",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 405,
+      "text": "Are you sure you want to delete this schedule?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 410,
+      "text": "Delete Schedule",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 428,
+      "text": "Total Backups",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 438,
+      "text": "Success Rate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 449,
+      "text": "Storage Used",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 459,
+      "text": "Active Schedules",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 471,
+      "text": "No recent backups found",
+      "type": "JSX Text"
+    },
+    {
+      "line": 542,
+      "text": "This will delete old backup files based on retention policies. Continue?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 574,
+      "text": "Recent Backups",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 590,
+      "text": "Refresh List",
+      "type": "JSX Text"
+    },
+    {
+      "line": 670,
+      "text": "Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 673,
+      "text": "Status",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 696,
+      "text": "No Cloud Storage Providers",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 697,
+      "text": "Configure cloud storage providers in the system settings to enable cloud backups.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 724,
+      "text": "Schedule Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 727,
+      "text": "e.g., Daily Database Backup",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 732,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 735,
+      "text": "Optional description of this backup schedule",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 744,
+      "text": "Backup Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 747,
+      "text": "Select backup type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 772,
+      "text": "Schedule (Cron)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 782,
+      "text": "Enable Schedule",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 789,
+      "text": "Retention Policy",
+      "type": "JSX Text"
+    },
+    {
+      "line": 795,
+      "text": "Local Retention (days)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 804,
+      "text": "Cloud Retention (days)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 816,
+      "text": "Cloud Provider",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 818,
+      "text": "Select cloud provider",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 845,
+      "text": "Execute Manual Backup",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 858,
+      "text": "Backup Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 886,
+      "text": "Upload to Cloud",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 888,
+      "text": "Optional: Select cloud provider",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 901,
+      "text": "Manual Backup",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 902,
+      "text": "This will create an immediate backup based on your selection. The backup will be saved locally and optionally uploaded to cloud storage.",
+      "type": "Attribute (description)"
+    }
+  ],
+  "client\\src\\components\\boms\\BOMOperations.js": [
+    {
+      "line": 125,
+      "text": "Delete this operation?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 158,
+      "text": "These costs are NOT issued from the warehouse. They are embedded in BOM total cost and flow into COGS (5001) when a sales invoice is posted.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 167,
+      "text": "Operation Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 168,
+      "text": "e.g. CNC Drilling, Edge Banding, Assembly",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 172,
+      "text": "Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 174,
+      "text": "Labor",
+      "type": "JSX Text"
+    },
+    {
+      "line": 175,
+      "text": "Machine",
+      "type": "JSX Text"
+    },
+    {
+      "line": 176,
+      "text": "Overhead",
+      "type": "JSX Text"
+    },
+    {
+      "line": 183,
+      "text": "Cost per Unit",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 184,
+      "text": "Fixed cost",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 188,
+      "text": "Time (minutes)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 189,
+      "text": "e.g. 30",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 193,
+      "text": "Rate per Hour",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 194,
+      "text": "e.g. 150",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 199,
+      "text": "Cost = (time_minutes / 60) × rate_per_hour, OR cost_per_unit if set directly",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 203,
+      "text": "Machine (optional)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 204,
+      "text": "Link to machine",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 211,
+      "text": "Cost Center (optional)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 212,
+      "text": "Link to cost center",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 218,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 219,
+      "text": "Optional notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 221,
+      "text": "Sort Order",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 226,
+      "text": "Accounting Hint",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 236,
+      "text": "Cancel",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\boms\\BOMsColumns.js": [
+    {
+      "line": 114,
+      "text": "View",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 118,
+      "text": "Edit",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 122,
+      "text": "Export PDF",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 125,
+      "text": "Version History",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 128,
+      "text": "Duplicate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 133,
+      "text": "Delete this BOM?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 138,
+      "text": "Delete",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\BOMs.js": [
+    {
+      "line": 74,
+      "text": "Print Settings",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 86,
+      "text": "Paper Size",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 91,
+      "text": "A4",
+      "type": "JSX Text"
+    },
+    {
+      "line": 92,
+      "text": "Letter",
+      "type": "JSX Text"
+    },
+    {
+      "line": 93,
+      "text": "Legal",
+      "type": "JSX Text"
+    },
+    {
+      "line": 98,
+      "text": "Orientation",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 103,
+      "text": "Portrait",
+      "type": "JSX Text"
+    },
+    {
+      "line": 104,
+      "text": "Landscape",
+      "type": "JSX Text"
+    },
+    {
+      "line": 110,
+      "text": "Font Size",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 115,
+      "text": "Small",
+      "type": "JSX Text"
+    },
+    {
+      "line": 116,
+      "text": "Medium",
+      "type": "JSX Text"
+    },
+    {
+      "line": 117,
+      "text": "Large",
+      "type": "JSX Text"
+    },
+    {
+      "line": 121,
+      "text": "Include Options",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 158,
+      "text": "Watermark Settings",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 171,
+      "text": "Watermark Text",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 175,
+      "text": "Enter watermark text",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 180,
+      "text": "Position",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 185,
+      "text": "Top Left",
+      "type": "JSX Text"
+    },
+    {
+      "line": 186,
+      "text": "Top Center",
+      "type": "JSX Text"
+    },
+    {
+      "line": 187,
+      "text": "Top Right",
+      "type": "JSX Text"
+    },
+    {
+      "line": 188,
+      "text": "Bottom Left",
+      "type": "JSX Text"
+    },
+    {
+      "line": 189,
+      "text": "Bottom Center",
+      "type": "JSX Text"
+    },
+    {
+      "line": 190,
+      "text": "Bottom Right",
+      "type": "JSX Text"
+    },
+    {
+      "line": 198,
+      "text": "Size",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 203,
+      "text": "Small",
+      "type": "JSX Text"
+    },
+    {
+      "line": 204,
+      "text": "Medium",
+      "type": "JSX Text"
+    },
+    {
+      "line": 205,
+      "text": "Large",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1303,
+      "text": "Bill of Materials",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1351,
+      "text": "Search BOMs by name or description...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1413,
+      "text": "BOM Details",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1462,
+      "text": "Model Name",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1466,
+      "text": "Total Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1483,
+      "text": "Materials List",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1530,
+      "text": "N/A",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1548,
+      "text": "Same unit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1617,
+      "text": "Model Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1620,
+      "text": "Enter model name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1625,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1629,
+      "text": "Enter description (optional)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1633,
+      "text": "Model Image",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1650,
+      "text": "Upload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1656,
+      "text": "Technical Drawing",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1673,
+      "text": "Upload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1728,
+      "text": "Material",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1732,
+      "text": "Select a material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1765,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1774,
+      "text": "Add Material to BOM",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1786,
+      "text": "Material",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1790,
+      "text": "Select a material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1823,
+      "text": "Quantity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1826,
+      "text": "Enter quantity",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1829,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1830,
+      "text": "Optional notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1859,
+      "text": "CSV Export Settings",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1869,
+      "text": "Include Options",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1894,
+      "text": "Delimiter",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1901,
+      "text": "Tab",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1906,
+      "text": "Encoding",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1911,
+      "text": "UTF-8",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1912,
+      "text": "UTF-16",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1913,
+      "text": "ASCII",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1919,
+      "text": "Date Format",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1924,
+      "text": "YYYY-MM-DD",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1925,
+      "text": "MM/DD/YYYY",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1926,
+      "text": "DD/MM/YYYY",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1934,
+      "text": "Bulk Delete BOMs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1956,
+      "text": "This action cannot be undone.",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1961,
+      "text": "Bulk Edit BOMs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1979,
+      "text": "Description (leave empty to keep current)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1981,
+      "text": "New description for all selected BOMs",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\BOMVersioning.js": [
+    {
+      "line": 209,
+      "text": "Initial",
+      "type": "JSX Text"
+    },
+    {
+      "line": 210,
+      "text": "Auto",
+      "type": "JSX Text"
+    },
+    {
+      "line": 253,
+      "text": "View Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 261,
+      "text": "Compare",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 272,
+      "text": "Rollback to this version",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 274,
+      "text": "Rollback to this version?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 275,
+      "text": "This will create a new version with the content from this version.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 338,
+      "text": "Basic Information Changes",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 359,
+      "text": "Items Changes",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 417,
+      "text": "No differences found between these versions",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 467,
+      "text": "Created",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 468,
+      "text": "Created By",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 469,
+      "text": "Change Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 470,
+      "text": "Items Count",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 471,
+      "text": "Change Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 475,
+      "text": "Items in this Version",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 492,
+      "text": "Create New Version",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 502,
+      "text": "Create Version",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 503,
+      "text": "This will create a snapshot of the current BOM state as a new version.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 516,
+      "text": "Change Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 521,
+      "text": "Describe what changed in this version...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 527,
+      "text": "Created By",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 530,
+      "text": "Enter your name or ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 551,
+      "text": "Compare Versions",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 574,
+      "text": "Select first version",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 602,
+      "text": "Select second version",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 620,
+      "text": "Change Log",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 662,
+      "text": "No changelog entries found",
+      "type": "Attribute (description)"
+    }
+  ],
+  "client\\src\\components\\BulkOperations.js": [
+    {
+      "line": 131,
+      "text": "Bulk Materials",
+      "type": "JSX Text"
+    },
+    {
+      "line": 135,
+      "text": "Upload a CSV or Excel file to bulk import materials. Download the template first to see the required format.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 162,
+      "text": "Click or drag CSV/Excel file to upload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 163,
+      "text": "Support for single file upload. Max 5MB.",
+      "type": "JSX Text"
+    },
+    {
+      "line": 170,
+      "text": "Bulk BOMs",
+      "type": "JSX Text"
+    },
+    {
+      "line": 174,
+      "text": "Upload a CSV or Excel file to bulk import Bill of Materials. Include material references by ID.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 201,
+      "text": "Click or drag CSV/Excel file to upload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 202,
+      "text": "Support for single file upload. Max 5MB.",
+      "type": "JSX Text"
+    },
+    {
+      "line": 209,
+      "text": "Bulk Suppliers",
+      "type": "JSX Text"
+    },
+    {
+      "line": 213,
+      "text": "Upload a CSV file to bulk import supplier records.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 239,
+      "text": "Click or drag CSV/Excel file to upload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 240,
+      "text": "Support for single file upload. Max 5MB.",
+      "type": "JSX Text"
+    },
+    {
+      "line": 253,
+      "text": "Last Import",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 263,
+      "text": "Errors",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 272,
+      "text": "Status",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 280,
+      "text": "Bulk Operations",
+      "type": "JSX Text"
+    },
+    {
+      "line": 287,
+      "text": "Import Results",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 290,
+      "text": "Total Processed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 294,
+      "text": "Successfully Imported",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 301,
+      "text": "Failed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 334,
+      "text": "Validation Results",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\Bundles.js": [
+    {
+      "line": 625,
+      "text": "View Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 634,
+      "text": "Edit Bundle",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 642,
+      "text": "Export to CSV",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 650,
+      "text": "Delete Bundle",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 652,
+      "text": "Are you sure you want to delete this bundle?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 672,
+      "text": "Product Bundles",
+      "type": "JSX Text"
+    },
+    {
+      "line": 732,
+      "text": "Bundle Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 735,
+      "text": "Enter bundle name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 741,
+      "text": "Bundle Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 744,
+      "text": "Select bundle type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 745,
+      "text": "Complete Set",
+      "type": "JSX Text"
+    },
+    {
+      "line": 746,
+      "text": "Bathroom Set",
+      "type": "JSX Text"
+    },
+    {
+      "line": 747,
+      "text": "Kitchen Set",
+      "type": "JSX Text"
+    },
+    {
+      "line": 748,
+      "text": "Custom Bundle",
+      "type": "JSX Text"
+    },
+    {
+      "line": 756,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 758,
+      "text": "Enter bundle description",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 765,
+      "text": "Base Price",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 779,
+      "text": "Discount Percentage",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 792,
+      "text": "Bundle Image",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 809,
+      "text": "Upload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 815,
+      "text": "Bundle Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 822,
+      "text": "Select BOM Model",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 834,
+      "text": "Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 843,
+      "text": "Notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 904,
+      "text": "Bundle Information",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 912,
+      "text": "Pricing",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 924,
+      "text": "Bundle Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 946,
+      "text": "No items in this bundle",
+      "type": "JSX Text"
+    },
+    {
+      "line": 969,
+      "text": "CSV Export Settings",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 987,
+      "text": "Data Fields",
+      "type": "JSX Text"
+    },
+    {
+      "line": 989,
+      "text": "Include column headers",
+      "type": "JSX Text"
+    },
+    {
+      "line": 995,
+      "text": "Description",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1000,
+      "text": "Bundle Type",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1008,
+      "text": "Items Count",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1013,
+      "text": "Discount",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1019,
+      "text": "Cost Analysis",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1022,
+      "text": "Export Options",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1023,
+      "text": "Delimiter",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1027,
+      "text": "Tab",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1031,
+      "text": "Formatting",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1034,
+      "text": "Date Format",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1036,
+      "text": "MM/DD/YYYY",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1037,
+      "text": "DD/MM/YYYY",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1038,
+      "text": "YYYY-MM-DD",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1039,
+      "text": "DD-MMM-YYYY",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1044,
+      "text": "Encoding",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1046,
+      "text": "UTF-8",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1047,
+      "text": "UTF-16",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1048,
+      "text": "ASCII",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\Cabinet3DViewer.jsx": [
+    {
+      "line": 494,
+      "text": "Construction Style",
+      "type": "JSX Text"
+    },
+    {
+      "line": 501,
+      "text": "Sides on Bottom",
+      "type": "JSX Text"
+    },
+    {
+      "line": 502,
+      "text": "Bottom Over Sides",
+      "type": "JSX Text"
+    },
+    {
+      "line": 505,
+      "text": "Bottom Lift (toe kick) mm",
+      "type": "JSX Text"
+    },
+    {
+      "line": 515,
+      "text": "Shelf Setback mm",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\Categories.js": [
+    {
+      "line": 293,
+      "text": "Total Subcategories",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 302,
+      "text": "Categories",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 327,
+      "text": "Subcategories",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 375,
+      "text": "Category Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 378,
+      "text": "Enter category name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 383,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 387,
+      "text": "Enter category description",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 426,
+      "text": "Parent Category",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 429,
+      "text": "Select parent category",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 440,
+      "text": "Subcategory Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 443,
+      "text": "Enter subcategory name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 448,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 452,
+      "text": "Enter subcategory description",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\Chat\\ChatWidget.js": [
+    {
+      "line": 343,
+      "text": "Messages",
+      "type": "JSX Text"
+    },
+    {
+      "line": 345,
+      "text": "Broadcast to all users",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 529,
+      "text": "Attach file",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 538,
+      "text": "Type a message...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 572,
+      "text": "Broadcast Message",
+      "type": "JSX Text"
+    },
+    {
+      "line": 595,
+      "text": "Enter your broadcast message...",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\common\\ErrorBoundary.js": [
+    {
+      "line": 67,
+      "text": "Something went wrong",
+      "type": "JSX Text"
+    },
+    {
+      "line": 75,
+      "text": "Error Details",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\common\\ResponsiveTable.js": [
+    {
+      "line": 172,
+      "text": "Record Details",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\CostCentersPage.js": [
+    {
+      "line": 106,
+      "text": "Yes",
+      "type": "JSX Text"
+    },
+    {
+      "line": 106,
+      "text": "No",
+      "type": "JSX Text"
+    },
+    {
+      "line": 114,
+      "text": "Delete this cost center?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 125,
+      "text": "Unassigned",
+      "type": "JSX Text"
+    },
+    {
+      "line": 133,
+      "text": "Cost Report",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 137,
+      "text": "Delete this machine?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 149,
+      "text": "Manage cost centers, register machines, view cost reports",
+      "type": "JSX Text"
+    },
+    {
+      "line": 153,
+      "text": "Cost Centers",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 154,
+      "text": "Machines",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 155,
+      "text": "Active",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 156,
+      "text": "Production CC",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 184,
+      "text": "Accounting Hints",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 185,
+      "text": "Each machine is linked to a Cost Center. When BOM operations reference a machine, the cost flows into COGS. Consumable tools (bits, blades) issued for a machine: Debit 6310 / Credit 1320. Maintenance materials: Debit 6400 / Credit 1330.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 196,
+      "text": "Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 196,
+      "text": "CC-CNC",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 197,
+      "text": "Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 197,
+      "text": "CNC Machine Center",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 198,
+      "text": "Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 200,
+      "text": "Production",
+      "type": "JSX Text"
+    },
+    {
+      "line": 201,
+      "text": "Administration",
+      "type": "JSX Text"
+    },
+    {
+      "line": 202,
+      "text": "Sales",
+      "type": "JSX Text"
+    },
+    {
+      "line": 205,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 208,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 220,
+      "text": "Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 220,
+      "text": "MCH-CNC01",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 221,
+      "text": "Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 221,
+      "text": "CNC Router",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 225,
+      "text": "Cost Center",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 226,
+      "text": "Select",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 232,
+      "text": "Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 232,
+      "text": "CNC, Table Saw, Edge Banding...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 236,
+      "text": "Hourly Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 237,
+      "text": "Location",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 237,
+      "text": "Workshop Floor 1",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 240,
+      "text": "Purchase Cost",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 241,
+      "text": "Depreciation Rate (%)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 243,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 246,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 256,
+      "text": "Close",
+      "type": "JSX Text"
+    },
+    {
+      "line": 260,
+      "text": "Machine",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 261,
+      "text": "Cost Center",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 262,
+      "text": "Hourly Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 263,
+      "text": "Period",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 267,
+      "text": "Direct Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 268,
+      "text": "Tools Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 269,
+      "text": "Maintenance",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 270,
+      "text": "TOTAL",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 273,
+      "text": "Accounting Hints",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\CostVarianceTracker.js": [
+    {
+      "line": 165,
+      "text": "Entity Type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 177,
+      "text": "Entity ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 196,
+      "text": "Estimated Cost",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 199,
+      "text": "Actual Cost",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 202,
+      "text": "Variance",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 220,
+      "text": "Cost Breakdown by Category",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 242,
+      "text": "Entity Type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 268,
+      "text": "Total Estimated",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 278,
+      "text": "Total Actual",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 288,
+      "text": "Overall Variance",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 309,
+      "text": "Total Estimated",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 319,
+      "text": "Total Actual",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 329,
+      "text": "Variance",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 341,
+      "text": "Cost Variance Tracker",
+      "type": "JSX Text"
+    },
+    {
+      "line": 344,
+      "text": "Record Estimate",
+      "type": "JSX Text"
+    },
+    {
+      "line": 345,
+      "text": "Record Actual Cost",
+      "type": "JSX Text"
+    },
+    {
+      "line": 354,
+      "text": "Record Cost Estimate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 362,
+      "text": "Entity Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 363,
+      "text": "Select type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 371,
+      "text": "Entity ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 372,
+      "text": "e.g., 123",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 376,
+      "text": "Estimated Cost ($)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 381,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 382,
+      "text": "Save Estimate",
+      "type": "JSX Text"
+    },
+    {
+      "line": 390,
+      "text": "Record Actual Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 398,
+      "text": "Entity Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 399,
+      "text": "Select type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 407,
+      "text": "Entity ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 408,
+      "text": "e.g., 123",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 414,
+      "text": "Actual Cost ($)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 419,
+      "text": "Category",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 420,
+      "text": "Select category",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 428,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 433,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 434,
+      "text": "Save Actual Cost",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\Customers.js": [
+    {
+      "line": 274,
+      "text": "Net 15",
+      "type": "JSX Text"
+    },
+    {
+      "line": 275,
+      "text": "Net 30",
+      "type": "JSX Text"
+    },
+    {
+      "line": 276,
+      "text": "Net 45",
+      "type": "JSX Text"
+    },
+    {
+      "line": 277,
+      "text": "Net 60",
+      "type": "JSX Text"
+    },
+    {
+      "line": 278,
+      "text": "COD",
+      "type": "JSX Text"
+    },
+    {
+      "line": 279,
+      "text": "Prepaid",
+      "type": "JSX Text"
+    },
+    {
+      "line": 314,
+      "text": "Loading...",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\DeliveryNotes.js": [
+    {
+      "line": 86,
+      "text": "Pack",
+      "type": "JSX Text"
+    },
+    {
+      "line": 87,
+      "text": "Ship",
+      "type": "JSX Text"
+    },
+    {
+      "line": 88,
+      "text": "Delivered",
+      "type": "JSX Text"
+    },
+    {
+      "line": 89,
+      "text": "Delete?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 100,
+      "text": "Create delivery notes from orders and track shipment status",
+      "type": "JSX Text"
+    },
+    {
+      "line": 102,
+      "text": "Total",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 103,
+      "text": "Pending",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 104,
+      "text": "In Transit",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 105,
+      "text": "Delivered",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 108,
+      "text": "New Delivery Note",
+      "type": "JSX Text"
+    },
+    {
+      "line": 109,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 113,
+      "text": "New Delivery Note",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 116,
+      "text": "Sales Order",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 116,
+      "text": "Link to order...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 118,
+      "text": "Delivery Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 119,
+      "text": "Total Items",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 122,
+      "text": "Driver",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 122,
+      "text": "Driver name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 123,
+      "text": "Vehicle",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 123,
+      "text": "Vehicle info",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 125,
+      "text": "Address",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 125,
+      "text": "Delivery address",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 126,
+      "text": "Contact Phone",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 126,
+      "text": "Phone number",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 127,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\ECOEditor.jsx": [
+    {
+      "line": 181,
+      "text": "Material name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 208,
+      "text": "pcs",
+      "type": "JSX Text"
+    },
+    {
+      "line": 209,
+      "text": "kg",
+      "type": "JSX Text"
+    },
+    {
+      "line": 223,
+      "text": "Reference designator",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 237,
+      "text": "Add",
+      "type": "JSX Text"
+    },
+    {
+      "line": 238,
+      "text": "Change",
+      "type": "JSX Text"
+    },
+    {
+      "line": 239,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 325,
+      "text": "ECO Editor",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 328,
+      "text": "Select BOM",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 332,
+      "text": "Select BOM",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 349,
+      "text": "ECO Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 352,
+      "text": "Describe the change",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 357,
+      "text": "Reason for Change",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 360,
+      "text": "Why is this change needed?",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 378,
+      "text": "Export CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 379,
+      "text": "View History",
+      "type": "JSX Text"
+    },
+    {
+      "line": 390,
+      "text": "ECO Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 408,
+      "text": "ECO History",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 415,
+      "text": "Version Comparison",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 417,
+      "text": "Current Version",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 420,
+      "text": "Proposed Version",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 423,
+      "text": "Changes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 426,
+      "text": "Impact",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\ErrorBoundary.jsx": [
+    {
+      "line": 23,
+      "text": "Something went wrong",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 26,
+      "text": "Retry",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\ExchangeRatesManager.js": [
+    {
+      "line": 179,
+      "text": "Delete this exchange rate?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 197,
+      "text": "Exchange Rates",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 206,
+      "text": "Currencies Tracked",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 215,
+      "text": "Last Updated",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 223,
+      "text": "Exchange Rates",
+      "type": "JSX Text"
+    },
+    {
+      "line": 226,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 257,
+      "text": "From Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 260,
+      "text": "Select",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 270,
+      "text": "To Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 273,
+      "text": "Select",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 284,
+      "text": "Exchange Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 290,
+      "text": "Effective Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 294,
+      "text": "Source",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 295,
+      "text": "e.g., Central Bank, Manual Entry",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 300,
+      "text": "Cancel",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\ExportManager.js": [
+    {
+      "line": 407,
+      "text": "Preview",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 414,
+      "text": "Use Template",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 424,
+      "text": "Clone Template",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 491,
+      "text": "Test Schedule",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 498,
+      "text": "Edit Schedule",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 509,
+      "text": "Delete Schedule",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 578,
+      "text": "Total Schedules",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 587,
+      "text": "Active Schedules",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 597,
+      "text": "Total Runs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 606,
+      "text": "Error Rate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 638,
+      "text": "Export History",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 639,
+      "text": "View and track all export activities and their status.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 701,
+      "text": "Export Manager",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 727,
+      "text": "Export Data",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 740,
+      "text": "Report Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 743,
+      "text": "Select report type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 744,
+      "text": "Materials",
+      "type": "JSX Text"
+    },
+    {
+      "line": 745,
+      "text": "BOMs",
+      "type": "JSX Text"
+    },
+    {
+      "line": 746,
+      "text": "Orders",
+      "type": "JSX Text"
+    },
+    {
+      "line": 747,
+      "text": "Inventory",
+      "type": "JSX Text"
+    },
+    {
+      "line": 748,
+      "text": "Trial Balance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 749,
+      "text": "Balance Sheet",
+      "type": "JSX Text"
+    },
+    {
+      "line": 750,
+      "text": "Profit &amp; Loss",
+      "type": "JSX Text"
+    },
+    {
+      "line": 751,
+      "text": "Cash Flow",
+      "type": "JSX Text"
+    },
+    {
+      "line": 757,
+      "text": "Export Format",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 760,
+      "text": "Select format",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 761,
+      "text": "CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 762,
+      "text": "Excel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 767,
+      "text": "Template (Optional)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 768,
+      "text": "Select template",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 781,
+      "text": "Date Range",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 785,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 786,
+      "text": "Select currency",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 787,
+      "text": "EGP",
+      "type": "JSX Text"
+    },
+    {
+      "line": 788,
+      "text": "USD",
+      "type": "JSX Text"
+    },
+    {
+      "line": 789,
+      "text": "EUR",
+      "type": "JSX Text"
+    },
+    {
+      "line": 790,
+      "text": "GBP",
+      "type": "JSX Text"
+    },
+    {
+      "line": 794,
+      "text": "Mode",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 795,
+      "text": "Select mode",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 796,
+      "text": "Functional",
+      "type": "JSX Text"
+    },
+    {
+      "line": 797,
+      "text": "Transactional",
+      "type": "JSX Text"
+    },
+    {
+      "line": 801,
+      "text": "Category",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 802,
+      "text": "Select category",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 841,
+      "text": "Schedule Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 844,
+      "text": "Enter schedule name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 847,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 848,
+      "text": "Enter description",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 855,
+      "text": "Report Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 858,
+      "text": "Select report type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 859,
+      "text": "Materials",
+      "type": "JSX Text"
+    },
+    {
+      "line": 860,
+      "text": "BOMs",
+      "type": "JSX Text"
+    },
+    {
+      "line": 861,
+      "text": "Orders",
+      "type": "JSX Text"
+    },
+    {
+      "line": 862,
+      "text": "Inventory",
+      "type": "JSX Text"
+    },
+    {
+      "line": 863,
+      "text": "Trial Balance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 864,
+      "text": "Balance Sheet",
+      "type": "JSX Text"
+    },
+    {
+      "line": 865,
+      "text": "Profit &amp; Loss",
+      "type": "JSX Text"
+    },
+    {
+      "line": 866,
+      "text": "Cash Flow",
+      "type": "JSX Text"
+    },
+    {
+      "line": 873,
+      "text": "Template",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 876,
+      "text": "Select template",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 889,
+      "text": "Schedule Configuration",
+      "type": "JSX Text"
+    },
+    {
+      "line": 895,
+      "text": "Frequency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 898,
+      "text": "Select frequency",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 899,
+      "text": "Daily",
+      "type": "JSX Text"
+    },
+    {
+      "line": 900,
+      "text": "Weekly",
+      "type": "JSX Text"
+    },
+    {
+      "line": 901,
+      "text": "Monthly",
+      "type": "JSX Text"
+    },
+    {
+      "line": 908,
+      "text": "Time",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 915,
+      "text": "Timezone",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 916,
+      "text": "Select timezone",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 917,
+      "text": "UTC",
+      "type": "JSX Text"
+    },
+    {
+      "line": 918,
+      "text": "Eastern Time",
+      "type": "JSX Text"
+    },
+    {
+      "line": 919,
+      "text": "Central Time",
+      "type": "JSX Text"
+    },
+    {
+      "line": 920,
+      "text": "Mountain Time",
+      "type": "JSX Text"
+    },
+    {
+      "line": 921,
+      "text": "Pacific Time",
+      "type": "JSX Text"
+    },
+    {
+      "line": 927,
+      "text": "Filters",
+      "type": "JSX Text"
+    },
+    {
+      "line": 931,
+      "text": "Date Range",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 936,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 937,
+      "text": "Currency",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 938,
+      "text": "EGP",
+      "type": "JSX Text"
+    },
+    {
+      "line": 939,
+      "text": "USD",
+      "type": "JSX Text"
+    },
+    {
+      "line": 940,
+      "text": "EUR",
+      "type": "JSX Text"
+    },
+    {
+      "line": 941,
+      "text": "GBP",
+      "type": "JSX Text"
+    },
+    {
+      "line": 946,
+      "text": "Mode",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 947,
+      "text": "Mode",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 948,
+      "text": "Functional",
+      "type": "JSX Text"
+    },
+    {
+      "line": 949,
+      "text": "Transactional",
+      "type": "JSX Text"
+    },
+    {
+      "line": 955,
+      "text": "Delivery Options",
+      "type": "JSX Text"
+    },
+    {
+      "line": 959,
+      "text": "Delivery Method",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 962,
+      "text": "Select delivery method",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 963,
+      "text": "Save to File",
+      "type": "JSX Text"
+    },
+    {
+      "line": 964,
+      "text": "Email",
+      "type": "JSX Text"
+    },
+    {
+      "line": 965,
+      "text": "FTP Upload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 966,
+      "text": "Webhook",
+      "type": "JSX Text"
+    },
+    {
+      "line": 972,
+      "text": "Active",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 994,
+      "text": "Template Preview",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1058,
+      "text": "Clone Template",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1067,
+      "text": "Template Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1070,
+      "text": "Enter template name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1075,
+      "text": "Template Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1078,
+      "text": "Select template type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1079,
+      "text": "Materials",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1080,
+      "text": "Orders",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1081,
+      "text": "Inventory",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1082,
+      "text": "BOMs",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1083,
+      "text": "Reports",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1089,
+      "text": "Export Format",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1092,
+      "text": "Select export format",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\HR.js": [
+    {
+      "line": 94,
+      "text": "Yes",
+      "type": "JSX Text"
+    },
+    {
+      "line": 94,
+      "text": "No",
+      "type": "JSX Text"
+    },
+    {
+      "line": 98,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 99,
+      "text": "Delete this employee?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 100,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 109,
+      "text": "Employees",
+      "type": "JSX Text"
+    },
+    {
+      "line": 113,
+      "text": "Add Employee",
+      "type": "JSX Text"
+    },
+    {
+      "line": 116,
+      "text": "Full Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 117,
+      "text": "Jane Doe",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 119,
+      "text": "Employee Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 120,
+      "text": "EMP-001",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 122,
+      "text": "Department",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 123,
+      "text": "HR",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 125,
+      "text": "Role",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 126,
+      "text": "Manager",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 128,
+      "text": "Base Salary",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 131,
+      "text": "Tax Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 134,
+      "text": "Deductions Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 137,
+      "text": "Active",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 141,
+      "text": "Create",
+      "type": "JSX Text"
+    },
+    {
+      "line": 148,
+      "text": "Full Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 151,
+      "text": "Employee Code",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 154,
+      "text": "Department",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 157,
+      "text": "Role",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 160,
+      "text": "Base Salary",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 163,
+      "text": "Tax Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 166,
+      "text": "Deductions Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 169,
+      "text": "Active",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 277,
+      "text": "Post",
+      "type": "JSX Text"
+    },
+    {
+      "line": 280,
+      "text": "Journal",
+      "type": "JSX Text"
+    },
+    {
+      "line": 282,
+      "text": "Details",
+      "type": "JSX Text"
+    },
+    {
+      "line": 290,
+      "text": "Payroll",
+      "type": "JSX Text"
+    },
+    {
+      "line": 293,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 294,
+      "text": "USD",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 296,
+      "text": "Tax Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 299,
+      "text": "Deductions Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 303,
+      "text": "Create Draft From Active Employees",
+      "type": "JSX Text"
+    },
+    {
+      "line": 353,
+      "text": "Print Payslip",
+      "type": "JSX Text"
+    },
+    {
+      "line": 489,
+      "text": "Attendance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 492,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 496,
+      "text": "Import from Fingerprint CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 504,
+      "text": "Upload CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 506,
+      "text": "employee_code,date,check_in,check_out,hours\\nEMP-001,2025-11-01,08:02,17:14,8.5",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 507,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 511,
+      "text": "Time Rules & Overtime",
+      "type": "JSX Text"
+    },
+    {
+      "line": 514,
+      "text": "Select employee",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 515,
+      "text": "Calculate Overtime",
+      "type": "JSX Text"
+    },
+    {
+      "line": 518,
+      "text": "Daily Hours",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 519,
+      "text": "Grace Minutes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 520,
+      "text": "Overtime Rate",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 521,
+      "text": "Start",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 522,
+      "text": "End",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 523,
+      "text": "Save Rule",
+      "type": "JSX Text"
+    },
+    {
+      "line": 650,
+      "text": "Approve",
+      "type": "JSX Text"
+    },
+    {
+      "line": 651,
+      "text": "Reject",
+      "type": "JSX Text"
+    },
+    {
+      "line": 660,
+      "text": "Leave Requests",
+      "type": "JSX Text"
+    },
+    {
+      "line": 663,
+      "text": "New Request",
+      "type": "JSX Text"
+    },
+    {
+      "line": 665,
+      "text": "Employee",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 668,
+      "text": "Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 671,
+      "text": "Start",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 674,
+      "text": "End",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 677,
+      "text": "Reason",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 680,
+      "text": "Medical Note",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 682,
+      "text": "Attach",
+      "type": "JSX Text"
+    },
+    {
+      "line": 686,
+      "text": "Submit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 692,
+      "text": "Current Stage",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 696,
+      "text": "Optional note",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 762,
+      "text": "Yes",
+      "type": "JSX Text"
+    },
+    {
+      "line": 762,
+      "text": "No",
+      "type": "JSX Text"
+    },
+    {
+      "line": 767,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 768,
+      "text": "Delete this holiday?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 769,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 778,
+      "text": "Holidays",
+      "type": "JSX Text"
+    },
+    {
+      "line": 781,
+      "text": "Add Holiday",
+      "type": "JSX Text"
+    },
+    {
+      "line": 783,
+      "text": "Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 786,
+      "text": "Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 789,
+      "text": "Paid",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 792,
+      "text": "Region",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 796,
+      "text": "Add",
+      "type": "JSX Text"
+    },
+    {
+      "line": 800,
+      "text": "Bulk Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 803,
+      "text": "Upload CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 805,
+      "text": "date,name,is_paid,region\\n2025-12-25,Christmas,1,Global",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 806,
+      "text": "Import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 810,
+      "text": "Edit Holiday",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 812,
+      "text": "Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 815,
+      "text": "Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 818,
+      "text": "Paid",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 821,
+      "text": "Region",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 916,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 917,
+      "text": "Delete this record?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 918,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 927,
+      "text": "Insurance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 930,
+      "text": "Add Insurance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 932,
+      "text": "Employee",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 935,
+      "text": "Provider",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 938,
+      "text": "Policy No",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 941,
+      "text": "Start",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 944,
+      "text": "End",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 947,
+      "text": "Premium",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 950,
+      "text": "Company",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 953,
+      "text": "Employee",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 956,
+      "text": "Renewal Reminder",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 960,
+      "text": "Add",
+      "type": "JSX Text"
+    },
+    {
+      "line": 964,
+      "text": "Upcoming Renewals",
+      "type": "JSX Text"
+    },
+    {
+      "line": 977,
+      "text": "Edit Insurance",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 979,
+      "text": "Employee",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 982,
+      "text": "Provider",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 985,
+      "text": "Policy No",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 988,
+      "text": "Start",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 991,
+      "text": "End",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 994,
+      "text": "Premium",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 997,
+      "text": "Company",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1000,
+      "text": "Employee",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1003,
+      "text": "Renewal Reminder",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1086,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1087,
+      "text": "Delete this allowance?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1088,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1097,
+      "text": "Allowances",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1100,
+      "text": "Add Allowance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1102,
+      "text": "Employee",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1105,
+      "text": "Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1108,
+      "text": "Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1111,
+      "text": "Recurring",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1114,
+      "text": "Effective From",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1117,
+      "text": "Effective To",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1121,
+      "text": "Add",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1124,
+      "text": "Edit Allowance",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1126,
+      "text": "Employee",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1129,
+      "text": "Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1132,
+      "text": "Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1135,
+      "text": "Recurring",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1138,
+      "text": "Effective From",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1141,
+      "text": "Effective To",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\ImportValidationModal.js": [
+    {
+      "line": 63,
+      "text": "New Items Detected",
+      "type": "JSX Text"
+    },
+    {
+      "line": 64,
+      "text": "Ready",
+      "type": "JSX Text"
+    },
+    {
+      "line": 74,
+      "text": "Import Analysis Report",
+      "type": "JSX Text"
+    },
+    {
+      "line": 121,
+      "text": "These materials will be automatically created in the database.",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\Inventory.js": [
+    {
+      "line": 374,
+      "text": "Loading inventory...",
+      "type": "JSX Text"
+    },
+    {
+      "line": 406,
+      "text": "Inventory Overview",
+      "type": "JSX Text"
+    },
+    {
+      "line": 410,
+      "text": "Inventory Management",
+      "type": "JSX Text"
+    },
+    {
+      "line": 424,
+      "text": "Total Materials",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 433,
+      "text": "Low Stock Items",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 443,
+      "text": "Critical Stock",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 453,
+      "text": "Active Alerts",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 474,
+      "text": "Stock Movements",
+      "type": "JSX Text"
+    },
+    {
+      "line": 477,
+      "text": "Stock Movements History",
+      "type": "JSX Text"
+    },
+    {
+      "line": 490,
+      "text": "Reorder Alerts",
+      "type": "JSX Text"
+    },
+    {
+      "line": 493,
+      "text": "Reorder Alerts",
+      "type": "JSX Text"
+    },
+    {
+      "line": 509,
+      "text": "Record Stock Movement",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 524,
+      "text": "Material",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 527,
+      "text": "Select material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 540,
+      "text": "Movement Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 544,
+      "text": "Stock In",
+      "type": "JSX Text"
+    },
+    {
+      "line": 545,
+      "text": "Stock Out",
+      "type": "JSX Text"
+    },
+    {
+      "line": 552,
+      "text": "Quantity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 567,
+      "text": "Reference Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 569,
+      "text": "e.g., Purchase Order, Production",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 575,
+      "text": "Reference ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 577,
+      "text": "e.g., PO-001",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 584,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 625,
+      "text": "Current Stock",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 634,
+      "text": "Minimum Stock",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 646,
+      "text": "Reorder Point",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 655,
+      "text": "Maximum Stock",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 665,
+      "text": "Location",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 667,
+      "text": "e.g., Warehouse A, Shelf B-3",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\Maintenance.js": [
+    {
+      "line": 113,
+      "text": "Start",
+      "type": "JSX Text"
+    },
+    {
+      "line": 114,
+      "text": "Complete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 115,
+      "text": "Delete?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 128,
+      "text": "Schedule preventive maintenance, track breakdowns, and monitor machine downtime",
+      "type": "JSX Text"
+    },
+    {
+      "line": 130,
+      "text": "Total MOs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 131,
+      "text": "Planned",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 132,
+      "text": "In Progress",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 133,
+      "text": "Breakdowns",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 134,
+      "text": "Downtime",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 135,
+      "text": "Total Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 138,
+      "text": "New Maintenance Order",
+      "type": "JSX Text"
+    },
+    {
+      "line": 139,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 144,
+      "text": "New Maintenance Order",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 147,
+      "text": "Machine",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 148,
+      "text": "Select machine...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 151,
+      "text": "Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 154,
+      "text": "Priority",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 158,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 159,
+      "text": "Describe maintenance needed...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 162,
+      "text": "Assigned To",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 162,
+      "text": "Technician name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 163,
+      "text": "Scheduled Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 165,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 170,
+      "text": "Complete Maintenance",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 173,
+      "text": "Total Downtime (minutes)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 176,
+      "text": "Maintenance Cost",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\MaterialRequisitionsPage.js": [
+    {
+      "line": 161,
+      "text": "View",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 163,
+      "text": "Submit for Approval",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 164,
+      "text": "Submit this requisition?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 165,
+      "text": "Submit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 170,
+      "text": "Approve",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 171,
+      "text": "Approve this requisition?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 172,
+      "text": "Approve",
+      "type": "JSX Text"
+    },
+    {
+      "line": 177,
+      "text": "Issue Materials → Create JE",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 178,
+      "text": "Issue materials? This will deduct from inventory and create a JE.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 179,
+      "text": "Issue",
+      "type": "JSX Text"
+    },
+    {
+      "line": 197,
+      "text": "Track material requests from production to warehouse, auto-JE on issue",
+      "type": "JSX Text"
+    },
+    {
+      "line": 201,
+      "text": "Total",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 202,
+      "text": "Draft",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 203,
+      "text": "Pending Approval",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 204,
+      "text": "Issued",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 219,
+      "text": "New Material Requisition",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 221,
+      "text": "Link to Sales Order",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 222,
+      "text": "Select order (optional)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 227,
+      "text": "Cost Center",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 228,
+      "text": "Select cost center (optional)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 232,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 235,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 236,
+      "text": "Create",
+      "type": "JSX Text"
+    },
+    {
+      "line": 240,
+      "text": "Workflow",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 240,
+      "text": "Create → Add Items → Submit → Approve → Issue (auto-creates JE)",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 248,
+      "text": "Add Item",
+      "type": "JSX Text"
+    },
+    {
+      "line": 250,
+      "text": "Submit?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 251,
+      "text": "Submit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 255,
+      "text": "Approve?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 256,
+      "text": "Approve",
+      "type": "JSX Text"
+    },
+    {
+      "line": 260,
+      "text": "Issue materials?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 261,
+      "text": "Issue",
+      "type": "JSX Text"
+    },
+    {
+      "line": 276,
+      "text": "Req #",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 277,
+      "text": "Status",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 278,
+      "text": "Order",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 279,
+      "text": "Cost Center",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 280,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 284,
+      "text": "Accounting Hint",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 292,
+      "text": "Requisition Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 308,
+      "text": "Add Item to Requisition",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 310,
+      "text": "Material",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 311,
+      "text": "Select material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 316,
+      "text": "Quantity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 319,
+      "text": "Cost Center (for this item)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 320,
+      "text": "Inherit from requisition",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 326,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 327,
+      "text": "Add",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\materials\\MaterialsColumns.js": [
+    {
+      "line": 30,
+      "text": "No image",
+      "type": "JSX Text"
+    },
+    {
+      "line": 65,
+      "text": "Uncategorized",
+      "type": "JSX Text"
+    },
+    {
+      "line": 107,
+      "text": "Low",
+      "type": "JSX Text"
+    },
+    {
+      "line": 120,
+      "text": "Edit",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 130,
+      "text": "Delete this material?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 135,
+      "text": "Delete",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 141,
+      "text": "Add to Inventory",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 149,
+      "text": "Price History",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\Materials.js": [
+    {
+      "line": 1075,
+      "text": "Select All",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1076,
+      "text": "Reset",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1193,
+      "text": "Select category",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1340,
+      "text": "Initial Stock",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1343,
+      "text": "Minimum Stock",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1346,
+      "text": "Reorder Point",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1349,
+      "text": "Maximum Stock",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1352,
+      "text": "Location",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1353,
+      "text": "e.g., Warehouse A",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1355,
+      "text": "Bin Location",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1356,
+      "text": "e.g., Rack 3 / Bin B",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1380,
+      "text": "Basic Information",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1384,
+      "text": "Material Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1387,
+      "text": "Enter material name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1394,
+      "text": "Brand",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1397,
+      "text": "Enter brand (optional)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1405,
+      "text": "Category",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1408,
+      "text": "Select category",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1422,
+      "text": "Sub Category",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1425,
+      "text": "Select subcategory",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1440,
+      "text": "Material Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1442,
+      "text": "Select material type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1457,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1460,
+      "text": "Optional description",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1467,
+      "text": "Cost & Units",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1471,
+      "text": "Current Cost",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1484,
+      "text": "Unit Category",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1488,
+      "text": "Select unit category",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1502,
+      "text": "Stock Unit (Inventory Tracking)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1508,
+      "text": "e.g. pcs, g, m",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1527,
+      "text": "Purchase Unit",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1533,
+      "text": "e.g. kg, bag, box",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1547,
+      "text": "1 Purchase Unit = ? Stock Units",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1561,
+      "text": "Issue Unit (Warehouse)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1567,
+      "text": "e.g. pcs, bag, box",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1581,
+      "text": "1 Issue Unit = ? Stock Units",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1595,
+      "text": "BOM Unit",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1601,
+      "text": "e.g. pcs, g, m",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1615,
+      "text": "1 BOM Unit = ? Stock Units",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1628,
+      "text": "Purchase Pack Size",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1640,
+      "text": "Conversion Summary",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1675,
+      "text": "Additional Information",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1679,
+      "text": "Supplier",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1682,
+      "text": "Enter supplier name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1686,
+      "text": "Material Image",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1720,
+      "text": "Additional Information",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1726,
+      "text": "Or enter image URL directly",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1774,
+      "text": "Import Materials (Excel; images + custom units)",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1793,
+      "text": "Click or drag file to this area to upload",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1807,
+      "text": "Reset & Import Materials (Excel with Images)",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1826,
+      "text": "Click or drag Excel file to reset & import",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1840,
+      "text": "Price History",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\MRPRecommendations.jsx": [
+    {
+      "line": 59,
+      "text": "Recommendations",
+      "type": "JSX Text"
+    },
+    {
+      "line": 65,
+      "text": "Confirm",
+      "type": "JSX Text"
+    },
+    {
+      "line": 66,
+      "text": "Reload",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\MRPWizard.jsx": [
+    {
+      "line": 31,
+      "text": "MRP Wizard",
+      "type": "JSX Text"
+    },
+    {
+      "line": 36,
+      "text": "Horizon (days)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 40,
+      "text": "Run",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\OffcutsManager.js": [
+    {
+      "line": 173,
+      "text": "Available",
+      "type": "JSX Text"
+    },
+    {
+      "line": 175,
+      "text": "Used",
+      "type": "JSX Text"
+    },
+    {
+      "line": 184,
+      "text": "Mark as used?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 185,
+      "text": "Use",
+      "type": "JSX Text"
+    },
+    {
+      "line": 188,
+      "text": "Delete this offcut?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 232,
+      "text": "Active",
+      "type": "JSX Text"
+    },
+    {
+      "line": 234,
+      "text": "Resolved",
+      "type": "JSX Text"
+    },
+    {
+      "line": 243,
+      "text": "Mark as resolved?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 244,
+      "text": "Resolve",
+      "type": "JSX Text"
+    },
+    {
+      "line": 264,
+      "text": "Manage sheet remnants from nesting jobs. Available offcuts can be used in future nesting operations.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 290,
+      "text": "Track defect zones on sheets. The nesting algorithm will avoid placing parts on active defect zones.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 313,
+      "text": "Available Offcuts",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 323,
+      "text": "Total Available Area",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 332,
+      "text": "Active Defects",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 342,
+      "text": "Offcuts & Defect Zones Management",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 345,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 364,
+      "text": "Add Offcut",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 370,
+      "text": "Material",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 371,
+      "text": "Select material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 379,
+      "text": "Width (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 384,
+      "text": "Height (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 389,
+      "text": "Storage Location",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 390,
+      "text": "e.g., Rack A, Shelf 3",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 392,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 397,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 398,
+      "text": "Save Offcut",
+      "type": "JSX Text"
+    },
+    {
+      "line": 406,
+      "text": "Add Defect Zone",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 414,
+      "text": "Sheet Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 415,
+      "text": "e.g., MDF, Plywood",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 419,
+      "text": "Material",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 420,
+      "text": "Select material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 430,
+      "text": "X Position (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 435,
+      "text": "Y Position (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 442,
+      "text": "Width (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 447,
+      "text": "Height (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 452,
+      "text": "Severity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 454,
+      "text": "Low",
+      "type": "JSX Text"
+    },
+    {
+      "line": 455,
+      "text": "Medium",
+      "type": "JSX Text"
+    },
+    {
+      "line": 456,
+      "text": "High",
+      "type": "JSX Text"
+    },
+    {
+      "line": 459,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 460,
+      "text": "Describe the defect...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 464,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 465,
+      "text": "Save Defect Zone",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\Orders.js": [
+    {
+      "line": 370,
+      "text": "Delete this item?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 484,
+      "text": "Customer Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 487,
+      "text": "Enter customer name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 492,
+      "text": "Order Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 500,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 504,
+      "text": "Optional notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 510,
+      "text": "Status",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 513,
+      "text": "Select status",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 514,
+      "text": "pending",
+      "type": "JSX Text"
+    },
+    {
+      "line": 515,
+      "text": "processing",
+      "type": "JSX Text"
+    },
+    {
+      "line": 516,
+      "text": "completed",
+      "type": "JSX Text"
+    },
+    {
+      "line": 589,
+      "text": "Order Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 602,
+      "text": "Material Requirements",
+      "type": "JSX Text"
+    },
+    {
+      "line": 636,
+      "text": "No material requirements",
+      "type": "JSX Text"
+    },
+    {
+      "line": 662,
+      "text": "Item Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 666,
+      "text": "Select item type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 667,
+      "text": "BOM Model",
+      "type": "JSX Text"
+    },
+    {
+      "line": 668,
+      "text": "Product Bundle",
+      "type": "JSX Text"
+    },
+    {
+      "line": 685,
+      "text": "Product Bundle",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 689,
+      "text": "Select product bundle",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 708,
+      "text": "BOM Model",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 712,
+      "text": "Select BOM model",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 731,
+      "text": "Quantity",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\PerformanceMonitor.js": [
+    {
+      "line": 152,
+      "text": "Keys",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 158,
+      "text": "Hit Rate",
+      "type": "JSX Text"
+    },
+    {
+      "line": 168,
+      "text": "Cache Efficiency",
+      "type": "JSX Text"
+    },
+    {
+      "line": 242,
+      "text": "Loading performance data...",
+      "type": "JSX Text"
+    },
+    {
+      "line": 250,
+      "text": "Performance Monitor",
+      "type": "JSX Text"
+    },
+    {
+      "line": 279,
+      "text": "Response Time",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 293,
+      "text": "Memory Usage",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 307,
+      "text": "Cache Status",
+      "type": "JSX Text"
+    },
+    {
+      "line": 325,
+      "text": "Short Term Cache",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 333,
+      "text": "Medium Term Cache",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 341,
+      "text": "Long Term Cache",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 351,
+      "text": "Cache Management",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 361,
+      "text": "Clear All Caches",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 380,
+      "text": "Warning",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 381,
+      "text": "This will clear all cached data and may temporarily impact performance while caches are rebuilt.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 386,
+      "text": "Are you sure you want to clear all caches?",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\PermissionMatrix.js": [
+    {
+      "line": 297,
+      "text": "Permission Management",
+      "type": "JSX Text"
+    },
+    {
+      "line": 347,
+      "text": "Reset to Defaults?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 348,
+      "text": "This will replace all current permissions for this role.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 364,
+      "text": "Delete Role?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 365,
+      "text": "This action cannot be undone. Users with this role may lose access.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 385,
+      "text": "Administrator Role",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 386,
+      "text": "The admin role has full access to all features by default. Changes here may limit admin capabilities.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 408,
+      "text": "Copy Permissions",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 422,
+      "text": "Select source role",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 435,
+      "text": "Warning",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 436,
+      "text": "This will replace ALL existing permissions for the target role.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 445,
+      "text": "Create New Role",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 461,
+      "text": "Role Name (Display Name)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 464,
+      "text": "e.g. Senior Supervisor",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 469,
+      "text": "Role ID",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 476,
+      "text": "e.g. senior_supervisor",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 481,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 483,
+      "text": "Describe what this role is for...",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\PriceHistory.js": [
+    {
+      "line": 209,
+      "text": "Price History",
+      "type": "JSX Text"
+    },
+    {
+      "line": 223,
+      "text": "Choose a material to view price history",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 274,
+      "text": "Current Price",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 286,
+      "text": "Average Price",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 297,
+      "text": "Min Price",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 309,
+      "text": "Max Price",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 352,
+      "text": "Price Trend",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 401,
+      "text": "Select a material to view its price history",
+      "type": "Attribute (description)"
+    }
+  ],
+  "client\\src\\components\\PrintTemplatesDesigner.js": [
+    {
+      "line": 206,
+      "text": "Delete this template?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 221,
+      "text": "Preset Templates",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 226,
+      "text": "Custom Templates",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 231,
+      "text": "BOMs Available",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 237,
+      "text": "Print Templates Designer",
+      "type": "JSX Text"
+    },
+    {
+      "line": 240,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 251,
+      "text": "Information",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 252,
+      "text": "Create custom BOM print templates or use preset templates to generate professional PDFs.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 258,
+      "text": "Preset Templates",
+      "type": "JSX Text"
+    },
+    {
+      "line": 268,
+      "text": "Custom Templates",
+      "type": "JSX Text"
+    },
+    {
+      "line": 281,
+      "text": "Create Custom Print Template",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 288,
+      "text": "Template Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 289,
+      "text": "e.g., Customer Quote Template",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 292,
+      "text": "Page Orientation",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 294,
+      "text": "Portrait",
+      "type": "JSX Text"
+    },
+    {
+      "line": 295,
+      "text": "Landscape",
+      "type": "JSX Text"
+    },
+    {
+      "line": 302,
+      "text": "Show Images",
+      "type": "JSX Text"
+    },
+    {
+      "line": 307,
+      "text": "Show Pricing",
+      "type": "JSX Text"
+    },
+    {
+      "line": 312,
+      "text": "Show Supplier",
+      "type": "JSX Text"
+    },
+    {
+      "line": 317,
+      "text": "Columns to Include",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 320,
+      "text": "Name",
+      "type": "JSX Text"
+    },
+    {
+      "line": 322,
+      "text": "Quantity",
+      "type": "JSX Text"
+    },
+    {
+      "line": 323,
+      "text": "Unit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 324,
+      "text": "Cost",
+      "type": "JSX Text"
+    },
+    {
+      "line": 325,
+      "text": "Supplier",
+      "type": "JSX Text"
+    },
+    {
+      "line": 330,
+      "text": "Header Text",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 331,
+      "text": "e.g., Company Name - Bill of Materials",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 334,
+      "text": "Footer Text",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 335,
+      "text": "e.g., Terms and conditions apply...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 340,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 341,
+      "text": "Save Template",
+      "type": "JSX Text"
+    },
+    {
+      "line": 349,
+      "text": "Generate PDF",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 357,
+      "text": "Select BOM",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 359,
+      "text": "Select a BOM",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 370,
+      "text": "Template",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 372,
+      "text": "Select template (optional)",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\ProcurementPlan.jsx": [
+    {
+      "line": 60,
+      "text": "Procurement Plan",
+      "type": "JSX Text"
+    },
+    {
+      "line": 62,
+      "text": "Export CSV",
+      "type": "JSX Text"
+    },
+    {
+      "line": 63,
+      "text": "Reload",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\ProductionDashboard.jsx": [
+    {
+      "line": 779,
+      "text": "Profit Margin (%)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 784,
+      "text": "Sheet Width (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 789,
+      "text": "Sheet Height (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 794,
+      "text": "Kerf (mm)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 799,
+      "text": "Algorithm",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 812,
+      "text": "Edge Banding",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 813,
+      "text": "Use Net Size",
+      "type": "JSX Text"
+    },
+    {
+      "line": 819,
+      "text": "Run Optimization",
+      "type": "JSX Text"
+    },
+    {
+      "line": 841,
+      "text": "Close",
+      "type": "JSX Text"
+    },
+    {
+      "line": 848,
+      "text": "Algorithm Comparison",
+      "type": "JSX Text"
+    },
+    {
+      "line": 877,
+      "text": "Use This",
+      "type": "JSX Text"
+    },
+    {
+      "line": 891,
+      "text": "Cost Breakdown",
+      "type": "JSX Text"
+    },
+    {
+      "line": 905,
+      "text": "Nesting Result",
+      "type": "JSX Text"
+    },
+    {
+      "line": 915,
+      "text": "Click to enlarge",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 927,
+      "text": "Click to enlarge",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1020,
+      "text": "Nesting Layout (Enlarged)",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1063,
+      "text": "Start (ISO)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1066,
+      "text": "End (ISO)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1067,
+      "text": "Optional",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1069,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1070,
+      "text": "Optional",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1074,
+      "text": "Schedule",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1075,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1107,
+      "text": "Inspector",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1110,
+      "text": "Status",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1112,
+      "text": "Pass",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1113,
+      "text": "Fail",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1116,
+      "text": "Pass Rate (%)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1119,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1124,
+      "text": "Save",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1125,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1191,
+      "text": "Select Edge Material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1244,
+      "text": "None",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1334,
+      "text": "Rectangular",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1344,
+      "text": "Delete hardware item",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1345,
+      "text": "Are you sure you want to remove this hardware?",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 1401,
+      "text": "Invalid Shape Data",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1427,
+      "text": "Error rendering shape",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1437,
+      "text": "Add Hardware",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1448,
+      "text": "Select Hardware",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1454,
+      "text": "Select Hardware",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1477,
+      "text": "Quantity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 1486,
+      "text": "Add to Cabinet",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1487,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1495,
+      "text": "3D Cabinet Preview",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\ProductionScheduling.js": [
+    {
+      "line": 117,
+      "text": "Schedule work orders to machines, track capacity, and manage the production timeline",
+      "type": "JSX Text"
+    },
+    {
+      "line": 121,
+      "text": "Active WOs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 122,
+      "text": "Scheduled",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 123,
+      "text": "Unscheduled",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 124,
+      "text": "Urgent",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 125,
+      "text": "Machines",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 126,
+      "text": "Busy Machines",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 130,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 142,
+      "text": "No active work orders",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 142,
+      "text": "Create work orders from the Work Orders page to see them here.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 196,
+      "text": "Machine",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 197,
+      "text": "Select machine...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 201,
+      "text": "Planned Duration (minutes)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 204,
+      "text": "Assigned Worker",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 205,
+      "text": "Select worker...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 217,
+      "text": "Start Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 220,
+      "text": "End Date",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\ProfileModal.js": [
+    {
+      "line": 218,
+      "text": "Username",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 224,
+      "text": "Email",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 230,
+      "text": "Full Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 233,
+      "text": "Phone",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 239,
+      "text": "Department",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 242,
+      "text": "Role",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 247,
+      "text": "Account Created",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 253,
+      "text": "Last Login",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 270,
+      "text": "Username",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 276,
+      "text": "Enter username",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 282,
+      "text": "Email",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 288,
+      "text": "Enter email",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 295,
+      "text": "Full Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 297,
+      "text": "Enter full name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 304,
+      "text": "Phone",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 306,
+      "text": "Enter phone number",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 312,
+      "text": "Department",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 314,
+      "text": "Enter department",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\ProtectedRoute.js": [
+    {
+      "line": 92,
+      "text": "Access Denied",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 98,
+      "text": "Contact your administrator if you believe this is an error.",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\Purchasing.js": [
+    {
+      "line": 455,
+      "text": "Submit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 457,
+      "text": "Approve All",
+      "type": "JSX Text"
+    },
+    {
+      "line": 458,
+      "text": "Details",
+      "type": "JSX Text"
+    },
+    {
+      "line": 459,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 460,
+      "text": "Delete this purchase request?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 461,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 478,
+      "text": "View",
+      "type": "JSX Text"
+    },
+    {
+      "line": 479,
+      "text": "Send",
+      "type": "JSX Text"
+    },
+    {
+      "line": 480,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 481,
+      "text": "Delete this purchase order?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 482,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 499,
+      "text": "Post",
+      "type": "JSX Text"
+    },
+    {
+      "line": 500,
+      "text": "Print Receipt",
+      "type": "JSX Text"
+    },
+    {
+      "line": 501,
+      "text": "Delete this receipt?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 502,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 554,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 555,
+      "text": "Create Purchase Request",
+      "type": "JSX Text"
+    },
+    {
+      "line": 556,
+      "text": "Create Purchase Order",
+      "type": "JSX Text"
+    },
+    {
+      "line": 614,
+      "text": "Send to Supplier",
+      "type": "JSX Text"
+    },
+    {
+      "line": 615,
+      "text": "Download PDF",
+      "type": "JSX Text"
+    },
+    {
+      "line": 616,
+      "text": "Email Preview",
+      "type": "JSX Text"
+    },
+    {
+      "line": 617,
+      "text": "Create & Post Receipt",
+      "type": "JSX Text"
+    },
+    {
+      "line": 621,
+      "text": "PO details will appear here.",
+      "type": "JSX Text"
+    },
+    {
+      "line": 649,
+      "text": "Approve Selected",
+      "type": "JSX Text"
+    },
+    {
+      "line": 652,
+      "text": "Optional: Force single supplier",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 697,
+      "text": "Send to Supplier",
+      "type": "JSX Text"
+    },
+    {
+      "line": 698,
+      "text": "Download PDF",
+      "type": "JSX Text"
+    },
+    {
+      "line": 699,
+      "text": "Email Preview",
+      "type": "JSX Text"
+    },
+    {
+      "line": 700,
+      "text": "Create & Post Receipt",
+      "type": "JSX Text"
+    },
+    {
+      "line": 705,
+      "text": "Receipt History",
+      "type": "JSX Text"
+    },
+    {
+      "line": 716,
+      "text": "Print",
+      "type": "JSX Text"
+    },
+    {
+      "line": 717,
+      "text": "Delete this receipt?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 718,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 764,
+      "text": "Department",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 765,
+      "text": "Notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 769,
+      "text": "Material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 786,
+      "text": "Supplier (optional)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 802,
+      "text": "Requested Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 805,
+      "text": "Unit",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 806,
+      "text": "Remarks",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 809,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 812,
+      "text": "Add Item",
+      "type": "JSX Text"
+    },
+    {
+      "line": 845,
+      "text": "Supplier ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 846,
+      "text": "Notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 850,
+      "text": "Material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 865,
+      "text": "Ordered Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 868,
+      "text": "Unit",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 869,
+      "text": "Price",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 872,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 875,
+      "text": "Add Item",
+      "type": "JSX Text"
+    },
+    {
+      "line": 880,
+      "text": "Email Purchase Order",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 903,
+      "text": "Select email template",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 909,
+      "text": "To (override supplier email)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 915,
+      "text": "CC (comma-separated)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 920,
+      "text": "BCC (comma-separated)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 926,
+      "text": "Email subject",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 928,
+      "text": "Use Rich Text Editor",
+      "type": "JSX Text"
+    },
+    {
+      "line": 932,
+      "text": "Bold",
+      "type": "JSX Text"
+    },
+    {
+      "line": 933,
+      "text": "Italic",
+      "type": "JSX Text"
+    },
+    {
+      "line": 934,
+      "text": "Underline",
+      "type": "JSX Text"
+    },
+    {
+      "line": 935,
+      "text": "List",
+      "type": "JSX Text"
+    },
+    {
+      "line": 939,
+      "text": "Link",
+      "type": "JSX Text"
+    },
+    {
+      "line": 952,
+      "text": "Email body (HTML allowed)",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 958,
+      "text": "PO PDF Preview",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 984,
+      "text": "Create Purchase Request",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1008,
+      "text": "Department",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1009,
+      "text": "Notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1012,
+      "text": "Material ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1015,
+      "text": "Requested Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1018,
+      "text": "Unit",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1021,
+      "text": "Remarks",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1024,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1027,
+      "text": "Add Item",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1032,
+      "text": "Create Purchase Order",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 1053,
+      "text": "Supplier ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1054,
+      "text": "Notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1057,
+      "text": "Material ID",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1060,
+      "text": "Ordered Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1063,
+      "text": "Unit",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1066,
+      "text": "Price",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 1069,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 1072,
+      "text": "Add Item",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\QualityControl.js": [
+    {
+      "line": 201,
+      "text": "Delete defect?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 214,
+      "text": "Inspect work orders, track defects, and monitor quality metrics",
+      "type": "JSX Text"
+    },
+    {
+      "line": 218,
+      "text": "Inspections",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 219,
+      "text": "Passed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 220,
+      "text": "Failed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 221,
+      "text": "Avg Pass Rate",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 222,
+      "text": "Open Defects",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 223,
+      "text": "Critical",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 233,
+      "text": "New Inspection",
+      "type": "JSX Text"
+    },
+    {
+      "line": 234,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 246,
+      "text": "Log Defect",
+      "type": "JSX Text"
+    },
+    {
+      "line": 247,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 257,
+      "text": "New QC Inspection",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 262,
+      "text": "Work Order",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 263,
+      "text": "Select WO...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 269,
+      "text": "Stage",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 271,
+      "text": "Cutting",
+      "type": "JSX Text"
+    },
+    {
+      "line": 272,
+      "text": "Edge Banding",
+      "type": "JSX Text"
+    },
+    {
+      "line": 273,
+      "text": "Drilling",
+      "type": "JSX Text"
+    },
+    {
+      "line": 274,
+      "text": "Assembly",
+      "type": "JSX Text"
+    },
+    {
+      "line": 275,
+      "text": "Final QC",
+      "type": "JSX Text"
+    },
+    {
+      "line": 276,
+      "text": "Packing",
+      "type": "JSX Text"
+    },
+    {
+      "line": 281,
+      "text": "Inspector",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 282,
+      "text": "Inspector name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 297,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 304,
+      "text": "Log Defect",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 307,
+      "text": "Work Order",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 308,
+      "text": "Select WO...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 312,
+      "text": "Defect Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 313,
+      "text": "Select type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 317,
+      "text": "Severity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 322,
+      "text": "Location on Product",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 323,
+      "text": "e.g., Top panel, Left side, Drawer 2",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 325,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 326,
+      "text": "Describe the defect...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 328,
+      "text": "Reported By",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 329,
+      "text": "Inspector / worker name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 335,
+      "text": "Resolve Defect",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 338,
+      "text": "Resolution",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 339,
+      "text": "How was it resolved?",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 346,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 347,
+      "text": "Resolution details...",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\Quotations.js": [
+    {
+      "line": 160,
+      "text": "Send",
+      "type": "JSX Text"
+    },
+    {
+      "line": 161,
+      "text": "Accept",
+      "type": "JSX Text"
+    },
+    {
+      "line": 163,
+      "text": "Delete?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 174,
+      "text": "Create quotes with auto BOM costing, track margins, and convert accepted quotes to orders",
+      "type": "JSX Text"
+    },
+    {
+      "line": 177,
+      "text": "Total Quotes",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 178,
+      "text": "Drafts",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 179,
+      "text": "Sent",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 180,
+      "text": "Accepted",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 181,
+      "text": "Avg Margin",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 182,
+      "text": "Total Value",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 186,
+      "text": "New Quotation",
+      "type": "JSX Text"
+    },
+    {
+      "line": 187,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 194,
+      "text": "New Quotation",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 199,
+      "text": "Customer",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 200,
+      "text": "Select customer...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 206,
+      "text": "Valid Until",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 210,
+      "text": "Tax %",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 211,
+      "text": "Discount %",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 214,
+      "text": "Line Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 218,
+      "text": "BOM...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 224,
+      "text": "Description",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 227,
+      "text": "Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 230,
+      "text": "Cost",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 233,
+      "text": "Price",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 240,
+      "text": "Add Item",
+      "type": "JSX Text"
+    },
+    {
+      "line": 243,
+      "text": "Subtotal",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 244,
+      "text": "Total Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 245,
+      "text": "Margin",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 248,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 260,
+      "text": "Status",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 261,
+      "text": "Total",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 262,
+      "text": "Margin",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 268,
+      "text": "Line Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 280,
+      "text": "Subtotal",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 281,
+      "text": "Discount",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 282,
+      "text": "Tax",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 283,
+      "text": "Total",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\ReorderSystem.js": [
+    {
+      "line": 309,
+      "text": "Edit Rule",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 312,
+      "text": "Are you sure you want to delete this reorder rule?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 321,
+      "text": "Delete Rule",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 329,
+      "text": "Generate Purchase Order",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 384,
+      "text": "Loading reorder system...",
+      "type": "JSX Text"
+    },
+    {
+      "line": 414,
+      "text": "Reorder Rules",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 423,
+      "text": "Auto Reorder Enabled",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 432,
+      "text": "Pending POs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 441,
+      "text": "Need Reorder",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 449,
+      "text": "Reorder Rules",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 459,
+      "text": "Recent Purchase Orders",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 487,
+      "text": "Material",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 490,
+      "text": "Select material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 501,
+      "text": "Supplier",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 504,
+      "text": "Select supplier",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 517,
+      "text": "Reorder Point",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 525,
+      "text": "Enter reorder point",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 532,
+      "text": "Reorder Quantity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 540,
+      "text": "Enter reorder quantity",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 550,
+      "text": "Lead Time (Days)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 554,
+      "text": "Enter lead time",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 562,
+      "text": "Auto Reorder",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 572,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 576,
+      "text": "Enter notes (optional)",
+      "type": "Attribute (placeholder)"
+    }
+  ],
+  "client\\src\\components\\Reports.js": [
+    {
+      "line": 281,
+      "text": "View Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 290,
+      "text": "Export PDF",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 298,
+      "text": "Export Excel",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 397,
+      "text": "Reports & Purchase Orders",
+      "type": "JSX Text"
+    },
+    {
+      "line": 408,
+      "text": "Purchase Orders",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 417,
+      "text": "Total PO Value",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 427,
+      "text": "Available Orders",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 475,
+      "text": "Generate Purchase Order",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 491,
+      "text": "Select Orders",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 496,
+      "text": "Select orders to include in purchase order",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 574,
+      "text": "Materials List",
+      "type": "JSX Text"
+    },
+    {
+      "line": 591,
+      "text": "Materials Usage Report",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 648,
+      "text": "Supplier",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 649,
+      "text": "Select supplier",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 655,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 656,
+      "text": "Notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 660,
+      "text": "Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 664,
+      "text": "Material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 681,
+      "text": "Ordered Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 690,
+      "text": "Unit",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 692,
+      "text": "Price",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 703,
+      "text": "Currency",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 713,
+      "text": "USD",
+      "type": "JSX Text"
+    },
+    {
+      "line": 714,
+      "text": "EUR",
+      "type": "JSX Text"
+    },
+    {
+      "line": 715,
+      "text": "GBP",
+      "type": "JSX Text"
+    },
+    {
+      "line": 716,
+      "text": "INR",
+      "type": "JSX Text"
+    },
+    {
+      "line": 719,
+      "text": "Remarks",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 730,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 733,
+      "text": "Add Item",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\Requisitions.js": [
+    {
+      "line": 261,
+      "text": "Submit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 263,
+      "text": "Approve All",
+      "type": "JSX Text"
+    },
+    {
+      "line": 264,
+      "text": "Issue All",
+      "type": "JSX Text"
+    },
+    {
+      "line": 265,
+      "text": "Print Issue Slip",
+      "type": "JSX Text"
+    },
+    {
+      "line": 266,
+      "text": "Details",
+      "type": "JSX Text"
+    },
+    {
+      "line": 269,
+      "text": "Edit",
+      "type": "JSX Text"
+    },
+    {
+      "line": 270,
+      "text": "Delete",
+      "type": "JSX Text"
+    },
+    {
+      "line": 285,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 286,
+      "text": "Create Requisition",
+      "type": "JSX Text"
+    },
+    {
+      "line": 300,
+      "text": "Approve All Items",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 305,
+      "text": "Approve all items to their requested quantities?",
+      "type": "JSX Text"
+    },
+    {
+      "line": 309,
+      "text": "Issue All Items",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 314,
+      "text": "Issue all items up to approved quantities?",
+      "type": "JSX Text"
+    },
+    {
+      "line": 318,
+      "text": "Create Requisition",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 342,
+      "text": "Department",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 343,
+      "text": "Notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 347,
+      "text": "Material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 363,
+      "text": "Requested Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 366,
+      "text": "Unit",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 367,
+      "text": "Remarks",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 370,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 373,
+      "text": "Add Item",
+      "type": "JSX Text"
+    },
+    {
+      "line": 384,
+      "text": "Department",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 385,
+      "text": "Notes",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 389,
+      "text": "Material",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 405,
+      "text": "Requested Qty",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 408,
+      "text": "Unit",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 409,
+      "text": "Remarks",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 412,
+      "text": "Remove",
+      "type": "JSX Text"
+    },
+    {
+      "line": 415,
+      "text": "Add Item",
+      "type": "JSX Text"
+    },
+    {
+      "line": 448,
+      "text": "Approve Selected",
+      "type": "JSX Text"
+    },
+    {
+      "line": 449,
+      "text": "Issue Selected",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\SalesInvoices.js": [
+    {
+      "line": 204,
+      "text": "View Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 208,
+      "text": "Post → Create JEs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 209,
+      "text": "Post this invoice? Revenue & COGS JEs will be created.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 215,
+      "text": "Edit",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 224,
+      "text": "Void → Reverse JEs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 225,
+      "text": "Void this invoice? Reversal JEs will be created.",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 230,
+      "text": "Cost Analysis",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 233,
+      "text": "Recalculate Actual Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 252,
+      "text": "Manage sales invoices, post to create JEs, track cost analysis",
+      "type": "JSX Text"
+    },
+    {
+      "line": 258,
+      "text": "Total Invoices",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 261,
+      "text": "Total Revenue",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 264,
+      "text": "Gross Profit",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 268,
+      "text": "Draft / Posted",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 291,
+      "text": "Create Sales Invoice from Order",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 293,
+      "text": "Select Order",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 294,
+      "text": "Select order",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 304,
+      "text": "Tax Rate (%)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 307,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 312,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 313,
+      "text": "Create Invoice",
+      "type": "JSX Text"
+    },
+    {
+      "line": 317,
+      "text": "Accounting Hint",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 317,
+      "text": "Creates DRAFT invoice. When you POST it → JE1: Debit AR (1200) / Credit Revenue (4001) + JE2: Debit COGS (5001) / Credit Inventory (1300)",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 323,
+      "text": "Tax Rate (%)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 326,
+      "text": "Discount Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 329,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 334,
+      "text": "Cancel",
+      "type": "JSX Text"
+    },
+    {
+      "line": 335,
+      "text": "Update",
+      "type": "JSX Text"
+    },
+    {
+      "line": 349,
+      "text": "Post this invoice?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 350,
+      "text": "Post",
+      "type": "JSX Text"
+    },
+    {
+      "line": 359,
+      "text": "Invoice #",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 360,
+      "text": "Status",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 361,
+      "text": "Customer",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 362,
+      "text": "Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 363,
+      "text": "Subtotal",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 364,
+      "text": "Tax ({selectedInvoice.tax_rate}%)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 365,
+      "text": "Total Amount",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 366,
+      "text": "Total Cost",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 367,
+      "text": "Gross Profit",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 372,
+      "text": "Revenue JE",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 373,
+      "text": "COGS JE",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 377,
+      "text": "Accounting Flow",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 384,
+      "text": "Line Items",
+      "type": "JSX Text"
+    },
+    {
+      "line": 408,
+      "text": "Close",
+      "type": "JSX Text"
+    },
+    {
+      "line": 415,
+      "text": "Revenue",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 418,
+      "text": "BOM Estimated Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 421,
+      "text": "Actual Material Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 429,
+      "text": "Cost Variance",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 437,
+      "text": "GP (BOM Est.)",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 440,
+      "text": "GP (Actual)",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 466,
+      "text": "Actual Material Consumption",
+      "type": "JSX Text"
+    },
+    {
+      "line": 486,
+      "text": "Accounting Hint",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 487,
+      "text": "BOM Estimated Cost includes: Materials + Operations (labor/machine/overhead). Actual Material Cost comes from warehouse requisition issues. Variance = Actual − Estimated.",
+      "type": "Attribute (description)"
+    }
+  ],
+  "client\\src\\components\\SettingsModal.js": [
+    {
+      "line": 198,
+      "text": "UI Preferences",
+      "type": "JSX Text"
+    },
+    {
+      "line": 201,
+      "text": "Theme",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 203,
+      "text": "Light",
+      "type": "JSX Text"
+    },
+    {
+      "line": 204,
+      "text": "Dark",
+      "type": "JSX Text"
+    },
+    {
+      "line": 209,
+      "text": "Compact Mode",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 217,
+      "text": "Collapse Sidebar",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 222,
+      "text": "Show Animations",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 230,
+      "text": "Data & Performance",
+      "type": "JSX Text"
+    },
+    {
+      "line": 233,
+      "text": "Default Page Size",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 243,
+      "text": "Enable Caching",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 251,
+      "text": "Auto Refresh Data",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 256,
+      "text": "Refresh Interval (seconds)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 264,
+      "text": "Cache Management",
+      "type": "JSX Text"
+    },
+    {
+      "line": 268,
+      "text": "Loading cache stats...",
+      "type": "JSX Text"
+    },
+    {
+      "line": 275,
+      "text": "Cache stats unavailable",
+      "type": "JSX Text"
+    },
+    {
+      "line": 302,
+      "text": "Notifications",
+      "type": "JSX Text"
+    },
+    {
+      "line": 305,
+      "text": "Enable Notifications",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 310,
+      "text": "Sound Alerts",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 315,
+      "text": "Email Notifications",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 323,
+      "text": "Export Settings",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 326,
+      "text": "Default Export Format",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 335,
+      "text": "Include Images in Exports",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 343,
+      "text": "Security",
+      "type": "JSX Text"
+    },
+    {
+      "line": 346,
+      "text": "Session Timeout (minutes)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 351,
+      "text": "Require Periodic Password Change",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 359,
+      "text": "Language & Locale",
+      "type": "JSX Text"
+    },
+    {
+      "line": 362,
+      "text": "Language",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 364,
+      "text": "English",
+      "type": "JSX Text"
+    },
+    {
+      "line": 366,
+      "text": "Español",
+      "type": "JSX Text"
+    },
+    {
+      "line": 367,
+      "text": "Français",
+      "type": "JSX Text"
+    },
+    {
+      "line": 368,
+      "text": "Deutsch",
+      "type": "JSX Text"
+    },
+    {
+      "line": 373,
+      "text": "Date Format",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 375,
+      "text": "MM/DD/YYYY",
+      "type": "JSX Text"
+    },
+    {
+      "line": 376,
+      "text": "DD/MM/YYYY",
+      "type": "JSX Text"
+    },
+    {
+      "line": 377,
+      "text": "YYYY-MM-DD",
+      "type": "JSX Text"
+    },
+    {
+      "line": 382,
+      "text": "Currency",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 397,
+      "text": "You have unsaved changes",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 398,
+      "text": "Don't forget to save your settings before closing this dialog.",
+      "type": "Attribute (description)"
+    }
+  ],
+  "client\\src\\components\\Suppliers.js": [
+    {
+      "line": 331,
+      "text": "Supplier Management",
+      "type": "JSX Text"
+    },
+    {
+      "line": 348,
+      "text": "Total Suppliers",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 361,
+      "text": "High Rated (4+ stars)",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 374,
+      "text": "Total Materials",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 387,
+      "text": "Avg Lead Time (days)",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 424,
+      "text": "Contact Information",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 447,
+      "text": "Business Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 483,
+      "text": "No supplier selected",
+      "type": "JSX Text"
+    },
+    {
+      "line": 484,
+      "text": "Select a supplier from the list and click the shop icon or double-click a row to view details.",
+      "type": "JSX Text"
+    },
+    {
+      "line": 517,
+      "text": "Supplier Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 529,
+      "text": "Contact Person",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 537,
+      "text": "Email",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 548,
+      "text": "Phone",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 556,
+      "text": "Address",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 564,
+      "text": "Payment Terms",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 566,
+      "text": "e.g., Net 30, COD",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 572,
+      "text": "Lead Time (days)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 583,
+      "text": "Rating",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 591,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\TemplateManager.jsx": [
+    {
+      "line": 226,
+      "text": "Sync all cabinets?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 229,
+      "text": "This will re-generate parts for ALL cabinets created from this template using their current dimensions.",
+      "type": "JSX Text"
+    },
+    {
+      "line": 242,
+      "text": "Delete this template?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 243,
+      "text": "This won't affect cabinets already created from this template.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 276,
+      "text": "Template Changes",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 277,
+      "text": "Editing this template will NOT affect cabinets that were already created from it. Each cabinet stores its own copy of the parameters.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 285,
+      "text": "Template Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 286,
+      "text": "e.g., Parametric Kitchen Base",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 289,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 293,
+      "text": "Part Definitions",
+      "type": "JSX Text"
+    },
+    {
+      "line": 296,
+      "text": "width",
+      "type": "JSX Text"
+    },
+    {
+      "line": 296,
+      "text": "height",
+      "type": "JSX Text"
+    },
+    {
+      "line": 296,
+      "text": "depth",
+      "type": "JSX Text"
+    },
+    {
+      "line": 296,
+      "text": "thickness_mm",
+      "type": "JSX Text"
+    },
+    {
+      "line": 296,
+      "text": "toe_kick_height",
+      "type": "JSX Text"
+    },
+    {
+      "line": 296,
+      "text": "back_thickness",
+      "type": "JSX Text"
+    },
+    {
+      "line": 306,
+      "text": "Part Name",
+      "type": "JSX Text"
+    },
+    {
+      "line": 308,
+      "text": "e.g., Side Panel",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 314,
+      "text": "Qty",
+      "type": "JSX Text"
+    },
+    {
+      "line": 322,
+      "text": "Width Formula",
+      "type": "JSX Text"
+    },
+    {
+      "line": 324,
+      "text": "e.g., depth",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 330,
+      "text": "Height Formula",
+      "type": "JSX Text"
+    },
+    {
+      "line": 332,
+      "text": "e.g., height - 100",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 338,
+      "text": "Thickness",
+      "type": "JSX Text"
+    },
+    {
+      "line": 357,
+      "text": "Cabinet Template Manager",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 385,
+      "text": "Import Polyboard PDF",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 412,
+      "text": "Click or drag Polyboard PDF to this area to import",
+      "type": "JSX Text"
+    }
+  ],
+  "client\\src\\components\\UserManagement.js": [
+    {
+      "line": 186,
+      "text": "You",
+      "type": "JSX Text"
+    },
+    {
+      "line": 248,
+      "text": "Edit User",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 268,
+      "text": "Change Password",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 280,
+      "text": "View Activity",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 289,
+      "text": "Delete User",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 291,
+      "text": "Are you sure you want to delete this user?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 292,
+      "text": "This action cannot be undone.",
+      "type": "Attribute (description)"
+    },
+    {
+      "line": 343,
+      "text": "User Management",
+      "type": "JSX Text"
+    },
+    {
+      "line": 367,
+      "text": "Total Users",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 376,
+      "text": "Active Users",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 386,
+      "text": "Administrators",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 461,
+      "text": "Username",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 467,
+      "text": "Enter username",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 472,
+      "text": "Full Name",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 475,
+      "text": "Enter full name",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 480,
+      "text": "Email",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 486,
+      "text": "Enter email address",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 492,
+      "text": "Password",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 498,
+      "text": "Enter password",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 504,
+      "text": "Role",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 507,
+      "text": "Select user role",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 540,
+      "text": "Change Password",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 556,
+      "text": "New Password",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 562,
+      "text": "Enter new password",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 567,
+      "text": "Confirm Password",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 581,
+      "text": "Confirm new password",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 603,
+      "text": "User Activity Log",
+      "type": "Attribute (title)"
+    }
+  ],
+  "client\\src\\components\\WarrantyClaims.js": [
+    {
+      "line": 89,
+      "text": "Start",
+      "type": "JSX Text"
+    },
+    {
+      "line": 90,
+      "text": "Resolve",
+      "type": "JSX Text"
+    },
+    {
+      "line": 91,
+      "text": "Delete?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 102,
+      "text": "Track customer warranty claims, manage resolutions, and monitor warranty costs",
+      "type": "JSX Text"
+    },
+    {
+      "line": 104,
+      "text": "Total Claims",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 105,
+      "text": "Open",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 106,
+      "text": "In Progress",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 107,
+      "text": "Resolved",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 108,
+      "text": "Avg Resolution",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 109,
+      "text": "Warranty Cost",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 112,
+      "text": "New Claim",
+      "type": "JSX Text"
+    },
+    {
+      "line": 113,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 118,
+      "text": "New Warranty Claim",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 121,
+      "text": "Order",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 122,
+      "text": "Product",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 122,
+      "text": "Which product has the issue?",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 123,
+      "text": "Issue Type",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 124,
+      "text": "Select issue type",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 126,
+      "text": "Description",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 126,
+      "text": "Describe the issue...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 128,
+      "text": "Low",
+      "type": "JSX Text"
+    },
+    {
+      "line": 128,
+      "text": "Medium",
+      "type": "JSX Text"
+    },
+    {
+      "line": 128,
+      "text": "High",
+      "type": "JSX Text"
+    },
+    {
+      "line": 128,
+      "text": "Urgent",
+      "type": "JSX Text"
+    },
+    {
+      "line": 128,
+      "text": "Priority",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 129,
+      "text": "Received Date",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 135,
+      "text": "Resolve Claim",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 138,
+      "text": "Resolution",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 141,
+      "text": "Resolution Cost",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 142,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    }
+  ],
+  "client\\src\\components\\WorkOrders.js": [
+    {
+      "line": 223,
+      "text": "View Details",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 225,
+      "text": "Start",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 229,
+      "text": "Complete",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 230,
+      "text": "Hold",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 234,
+      "text": "Resume",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 236,
+      "text": "Delete this work order?",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 247,
+      "text": "Manage work orders, track production stages, and monitor shop floor progress",
+      "type": "JSX Text"
+    },
+    {
+      "line": 251,
+      "text": "Total WOs",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 252,
+      "text": "Planned",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 253,
+      "text": "In Progress",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 254,
+      "text": "Completed",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 255,
+      "text": "On Hold",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 256,
+      "text": "Total Units",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 262,
+      "text": "New Work Order",
+      "type": "JSX Text"
+    },
+    {
+      "line": 263,
+      "text": "From Sales Order...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 270,
+      "text": "Search WOs...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 272,
+      "text": "Status",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 275,
+      "text": "Priority",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 278,
+      "text": "Refresh",
+      "type": "JSX Text"
+    },
+    {
+      "line": 294,
+      "text": "Create Work Order",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 299,
+      "text": "Sales Order (optional)",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 300,
+      "text": "Link to order...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 306,
+      "text": "BOM / Product",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 307,
+      "text": "Select BOM...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 315,
+      "text": "Quantity",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 320,
+      "text": "Priority",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 327,
+      "text": "Assigned To",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 328,
+      "text": "Worker...",
+      "type": "Attribute (placeholder)"
+    },
+    {
+      "line": 336,
+      "text": "Scheduled Start",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 341,
+      "text": "Scheduled End",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 346,
+      "text": "Notes",
+      "type": "Attribute (label)"
+    },
+    {
+      "line": 363,
+      "text": "Status",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 370,
+      "text": "Priority",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 377,
+      "text": "Quantity",
+      "type": "Attribute (title)"
+    },
+    {
+      "line": 394,
+      "text": "Production Stages",
+      "type": "JSX Text"
+    },
+    {
+      "line": 442,
+      "text": "No stages defined",
+      "type": "JSX Text"
+    }
+  ]
+}

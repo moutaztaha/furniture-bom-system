@@ -1,0 +1,17 @@
+{
+  "ignore": [
+    "exports/**",
+    "uploads/**",
+    "backups/**",
+    "logs/**",
+    "client/build/**"
+  ],
+  "ext": "js,json",
+  "watch": [
+    "server.js",
+    "routes",
+    "middleware",
+    "utils",
+    "config"
+  ]
+}

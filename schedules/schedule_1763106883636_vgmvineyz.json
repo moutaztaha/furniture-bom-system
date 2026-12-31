@@ -1,0 +1,28 @@
+{
+  "id": "schedule_1763106883636_vgmvineyz",
+  "name": "Trial Balance Test (Default Template)",
+  "description": "Trial Balance export test with default template",
+  "reportType": "trial_balance",
+  "template": {
+    "format": "pdf"
+  },
+  "cronExpression": "*/30 * * * *",
+  "timezone": "UTC",
+  "active": true,
+  "delivery": {
+    "method": "file"
+  },
+  "filters": {
+    "from": "1970-01-01T00:00:00.000Z",
+    "currency": "EGP",
+    "to": "2025-11-14T07:54:43.4870808Z",
+    "mode": "functional"
+  },
+  "periodPreset": null,
+  "createdAt": "2025-11-14T07:54:43.636Z",
+  "createdBy": "system",
+  "lastRun": "2026-05-01T11:00:00.030Z",
+  "nextRun": "2026-05-01T11:01:00.030Z",
+  "runCount": 228,
+  "errorCount": 3
+}

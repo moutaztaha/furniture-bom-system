@@ -1,0 +1,31 @@
+{
+  "name": "Inventory Valuation Report",
+  "description": "Comprehensive inventory analysis with charts",
+  "type": "inventory",
+  "format": "pdf",
+  "layout": "landscape",
+  "sections": [
+    {
+      "type": "header",
+      "title": "Inventory Valuation Report",
+      "subtitle": "As of {date}"
+    },
+    {
+      "type": "summary",
+      "title": "Key Metrics",
+      "metrics": ["total_items", "total_value", "avg_cost_per_item", "categories_count"]
+    },
+    {
+      "type": "chart",
+      "title": "Inventory Value by Category",
+      "chartType": "bar",
+      "data": "value_by_category"
+    },
+    {
+      "type": "table",
+      "title": "High-Value Items",
+      "columns": ["name", "category_name", "current_cost", "total_value"],
+      "filter": "high_value_items"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabinet Parametric System - Production Dashboard</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/antd/5.12.8/antd.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/antd/5.12.8/antd.min.css" />
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+                sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-size: 18px;
+            color: #666;
+        }
+        
+        .error {
+            color: #ff4d4f;
+            text-align: center;
+            padding: 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <div class="loading">Loading Cabinet Parametric System...</div>
+    </div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+        const { 
+            Layout, Menu, Card, Row, Col, Statistic, Table, Button, Modal, Form, 
+            Input, InputNumber, Select, Tag, Space, Tabs, Alert, Progress, Spin 
+        } = antd;
+        const { 
+            DashboardOutlined, PlusOutlined, SettingOutlined, ToolOutlined,
+            ShoppingCartOutlined, CheckCircleOutlined, ClockCircleOutlined,
+            WarningOutlined, AppstoreOutlined, BuildOutlined, FileTextOutlined
+        } = icons;
+
+        // Production Dashboard Component
+        const ProductionDashboard = () => {
+            const [loading, setLoading] = useState(true);
+            const [error, setError] = useState(null);
+            const [metrics, setMetrics] = useState(null);
+            const [templates, setTemplates] = useState([]);
+            const [instances, setInstances] = useState([]);
+            const [createModalVisible, setCreateModalVisible] = useState(false);
+            const [creating, setCreating] = useState(false);
+
+            // Fetch dashboard data
+            const fetchDashboardData = async () => {
+                try {
+                    setLoading(true);
+                    setError(null);
+
+                    // Fetch templates
+                    const templatesResponse = await fetch('http://localhost:3003/api/cabinets/templates');
+                    if (!templatesResponse.ok) throw new Error('Failed to fetch templates');
+                    const templatesData = await templatesResponse.json();
+                    setTemplates(templatesData);
+
+                    // Fetch instances
+                    const instancesResponse = await fetch('http://localhost:3003/api/cabinets/instances');
+                    if (!instancesResponse.ok) throw new Error('Failed to fetch instances');
+                    const instancesData = await instancesResponse.json();
+                    setInstances(instancesData);
+
+                    // Calculate metrics
+                    const totalCabinets = instancesData.length;
+                    const activeCabinets = instancesData.filter(instance => instance.status === 'active').length;
+                    const draftCabinets = instancesData.filter(instance => instance.status === 'draft').length;
+                    
+                    setMetrics({
+                        totalCabinets,
+                        activeCabinets,
+                        draftCabinets,
+                        totalTemplates: templatesData.length
+                    });
+
+                } catch (err) {
+                    setError(err.message);
+                } finally {
+                    setLoading(false);
+                }
+            };
+
+            useEffect(() => {
+                fetchDashboardData();
+            }, []);
+
+            const handleCreateCabinet = async (values) => {
+                try {
+                    setCreating(true);
+                    const response = await fetch('http://localhost:3003/api/cabinets/instances', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            template_id: values.template_id,
+                            name: values.name,
+                            params: {
+                                width_mm: values.width_mm,
+                                height_mm: values.height_mm,
+                                depth_mm: values.depth_mm,
+                                thickness_mm: values.thickness_mm,
+                                shelf_count: values.shelf_count,
+                                door_count: values.door_count,
+                                material_id: 1
+                            }
+                        })
+                    });
+
+                    if (!response.ok) throw new Error('Failed to create cabinet');
+                    
+                    setCreateModalVisible(false);
+                    fetchDashboardData(); // Refresh data
+                } catch (err) {
+                    alert('Error creating cabinet: ' + err.message);
+                } finally {
+                    setCreating(false);
+                }
+            };
+
+            if (loading) {
+                return (
+                    <Layout style={{ minHeight: '100vh' }}>
+                        <Layout.Content style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+                            <Spin size="large" />
+                        </Layout.Content>
+                    </Layout>
+                );
+            }
+
+            if (error) {
+                return (
+                    <Layout style={{ minHeight: '100vh' }}>
+                        <Layout.Content style={{ padding: '50px' }}>
+                            <Alert
+                                message="Error Loading Dashboard"
+                                description={error}
+                                type="error"
+                                action={
+                                    <Button onClick={fetchDashboardData} type="primary">
+                                        Retry
+                                    </Button>
+                                }
+                            />
+                        </Layout.Content>
+                    </Layout>
+                );
+            }
+
+            const columns = [
+                {
+                    title: 'Name',
+                    dataIndex: 'name',
+                    key: 'name',
+                },
+                {
+                    title: 'Template',
+                    dataIndex: 'template_id',
+                    key: 'template_id',
+                    render: (templateId) => {
+                        const template = templates.find(t => t.id === templateId);
+                        return template ? template.name : 'Unknown';
+                    }
+                },
+                {
+                    title: 'Status',
+                    dataIndex: 'status',
+                    key: 'status',
+                    render: (status) => {
+                        const color = status === 'active' ? 'green' : status === 'draft' ? 'orange' : 'blue';
+                        return <Tag color={color}>{status.toUpperCase()}</Tag>;
+                    }
+                },
+                {
+                    title: 'Created',
+                    dataIndex: 'created_at',
+                    key: 'created_at',
+                    render: (date) => new Date(date).toLocaleDateString(),
+                }
+            ];
+
+            return (
+                <Layout style={{ minHeight: '100vh' }}>
+                    <Layout.Header style={{ background: '#001529', padding: '0 20px' }}>
+                        <div style={{ color: 'white', fontSize: '20px', fontWeight: 'bold' }}>
+                            <DashboardOutlined style={{ marginRight: '10px' }} />
+                            Cabinet Parametric System
+                        </div>
+                    </Layout.Header>
+                    
+                    <Layout.Content style={{ padding: '20px' }}>
+                        <Row gutter={[16, 16]} style={{ marginBottom: '20px' }}>
+                            <Col span={6}>
+                                <Card>
+                                    <Statistic
+                                        title="Total Cabinets"
+                                        value={metrics?.totalCabinets || 0}
+                                        prefix={<AppstoreOutlined />}
+                                    />
+                                </Card>
+                            </Col>
+                            <Col span={6}>
+                                <Card>
+                                    <Statistic
+                                        title="Active Cabinets"
+                                        value={metrics?.activeCabinets || 0}
+                                        prefix={<CheckCircleOutlined style={{ color: '#52c41a' }} />}
+                                    />
+                                </Card>
+                            </Col>
+                            <Col span={6}>
+                                <Card>
+                                    <Statistic
+                                        title="Draft Cabinets"
+                                        value={metrics?.draftCabinets || 0}
+                                        prefix={<ClockCircleOutlined style={{ color: '#faad14' }} />}
+                                    />
+                                </Card>
+                            </Col>
+                            <Col span={6}>
+                                <Card>
+                                    <Statistic
+                                        title="Templates"
+                                        value={metrics?.totalTemplates || 0}
+                                        prefix={<BuildOutlined />}
+                                    />
+                                </Card>
+                            </Col>
+                        </Row>
+
+                        <Card 
+                            title="Cabinet Instances" 
+                            extra={
+                                <Button 
+                                    type="primary" 
+                                    icon={<PlusOutlined />}
+                                    onClick={() => setCreateModalVisible(true)}
+                                >
+                                    Create New Cabinet
+                                </Button>
+                            }
+                        >
+                            <Table
+                                columns={columns}
+                                dataSource={instances}
+                                rowKey="id"
+                                pagination={{ pageSize: 10 }}
+                            />
+                        </Card>
+                    </Layout.Content>
+
+                    <Modal
+                        title="Create New Cabinet"
+                        visible={createModalVisible}
+                        onCancel={() => setCreateModalVisible(false)}
+                        footer={null}
+                    >
+                        <Form
+                            layout="vertical"
+                            onFinish={handleCreateCabinet}
+                            initialValues={{
+                                template_id: 1,
+                                width_mm: 600,
+                                height_mm: 720,
+                                depth_mm: 580,
+                                thickness_mm: 18,
+                                shelf_count: 1,
+                                door_count: 1
+                            }}
+                        >
+                            <Form.Item
+                                label="Template"
+                                name="template_id"
+                                rules={[{ required: true, message: 'Please select a template!' }]}
+                            >
+                                <Select placeholder="Select template">
+                                    {templates.map(template => (
+                                        <Select.Option key={template.id} value={template.id}>
+                                            {template.name}
+                                        </Select.Option>
+                                    ))}
+                                </Select>
+                            </Form.Item>
+
+                            <Form.Item
+                                label="Cabinet Name"
+                                name="name"
+                                rules={[{ required: true, message: 'Please enter a name!' }]}
+                            >
+                                <Input placeholder="Enter cabinet name" />
+                            </Form.Item>
+
+                            <Row gutter={16}>
+                                <Col span={8}>
+                                    <Form.Item
+                                        label="Width (mm)"
+                                        name="width_mm"
+                                        rules={[{ required: true }]}
+                                    >
+                                        <InputNumber min={300} max={1200} style={{ width: '100%' }} />
+                                    </Form.Item>
+                                </Col>
+                                <Col span={8}>
+                                    <Form.Item
+                                        label="Height (mm)"
+                                        name="height_mm"
+                                        rules={[{ required: true }]}
+                                    >
+                                        <InputNumber min={300} max={800} style={{ width: '100%' }} />
+                                    </Form.Item>
+                                </Col>
+                                <Col span={8}>
+                                    <Form.Item
+                                        label="Depth (mm)"
+                                        name="depth_mm"
+                                        rules={[{ required: true }]}
+                                    >
+                                        <InputNumber min={250} max={600} style={{ width: '100%' }} />
+                                    </Form.Item>
+                                </Col>
+                            </Row>
+
+                            <Row gutter={16}>
+                                <Col span={8}>
+                                    <Form.Item
+                                        label="Thickness (mm)"
+                                        name="thickness_mm"
+                                        rules={[{ required: true }]}
+                                    >
+                                        <InputNumber min={15} max={25} style={{ width: '100%' }} />
+                                    </Form.Item>
+                                </Col>
+                                <Col span={8}>
+                                    <Form.Item
+                                        label="Shelf Count"
+                                        name="shelf_count"
+                                        rules={[{ required: true }]}
+                                    >
+                                        <InputNumber min={0} max={5} style={{ width: '100%' }} />
+                                    </Form.Item>
+                                </Col>
+                                <Col span={8}>
+                                    <Form.Item
+                                        label="Door Count"
+                                        name="door_count"
+                                        rules={[{ required: true }]}
+                                    >
+                                        <InputNumber min={1} max={3} style={{ width: '100%' }} />
+                                    </Form.Item>
+                                </Col>
+                            </Row>
+
+                            <Form.Item>
+                                <Space>
+                                    <Button type="primary" htmlType="submit" loading={creating}>
+                                        Create Cabinet
+                                    </Button>
+                                    <Button onClick={() => setCreateModalVisible(false)}>
+                                        Cancel
+                                    </Button>
+                                </Space>
+                            </Form.Item>
+                        </Form>
+                    </Modal>
+                </Layout>
+            );
+        };
+
+        // Mount the app
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<ProductionDashboard />);
+    </script>
+</body>
+</html>

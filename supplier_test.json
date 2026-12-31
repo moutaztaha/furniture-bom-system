@@ -1,0 +1,12 @@
+{
+  "name": "Test Supplier Beta",
+  "contact_person": "Alex Buyer",
+  "email": "test-supplier-beta@example.com",
+  "phone": "1234567891",
+  "address": "125 Road City",
+  "payment_terms": "Net 30",
+  "lead_time_days": 7,
+  "rating": 4.5,
+  "notes": "Seeded via API",
+  "is_active": 1
+}

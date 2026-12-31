@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["DOM", "DOM.Iterable", "ES6"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx"
+  },
+  "include": [
+    "client/src/**/*",
+    "server.js",
+    "routes/**/*",
+    "middleware/**/*",
+    "utils/**/*",
+    "database/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "client/build",
+    "client/node_modules"
+  ]
+}

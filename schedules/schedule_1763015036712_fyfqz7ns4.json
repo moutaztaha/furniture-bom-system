@@ -1,0 +1,25 @@
+{
+  "id": "schedule_1763015036712_fyfqz7ns4",
+  "name": "Monthly AP Statement",
+  "description": "Accounts Payable subledger statement generated monthly",
+  "reportType": "subledger_ap",
+  "template": {
+    "format": "pdf"
+  },
+  "cronExpression": "0 8 1 * *",
+  "timezone": "UTC",
+  "active": false,
+  "delivery": {
+    "method": "file"
+  },
+  "filters": {
+    "mode": "functional"
+  },
+  "periodPreset": "previous_month",
+  "createdAt": "2025-11-13T06:23:56.712Z",
+  "createdBy": "system",
+  "lastRun": null,
+  "nextRun": "2025-11-13T06:24:56.732Z",
+  "runCount": 0,
+  "errorCount": 0
+}

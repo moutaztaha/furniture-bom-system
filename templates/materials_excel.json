@@ -1,0 +1,34 @@
+{
+  "name": "Materials Workbook",
+  "description": "Comprehensive materials report with multiple sheets",
+  "type": "materials",
+  "format": "excel",
+  "sheets": [
+    {
+      "name": "Materials",
+      "headers": [
+        "ID", "Name", "Category", "Subcategory", "Current Cost (per purchase unit)",
+        "Purchase Unit", "Consumption Unit", "Purchase Pack Size", "Unit Category",
+        "Description", "Custom Conversions (JSON)", "Image"
+      ],
+      "fields": [
+        "id", "name", "category_name", "subcategory_name", "current_cost",
+        "purchase_unit", "consumption_unit", "purchase_pack_size", "unit_category",
+        "description", "custom_conversions", "image_path"
+      ]
+    },
+    {
+      "name": "Cost Analysis",
+      "headers": ["Material", "Current Cost", "Category", "Cost per Unit"],
+      "fields": ["name", "current_cost", "category_name", "cost_per_unit"]
+    }
+  ],
+  "formatting": {
+    "currency": ["current_cost", "cost_per_unit"],
+    "styles": {
+      "header": { "bold": true, "backgroundColor": "#4472C4", "fontColor": "#FFFFFF" },
+      "currency": { "numberFormat": "$#,##0.00" },
+      "date": { "numberFormat": "mm/dd/yyyy" }
+    }
+  }
+}

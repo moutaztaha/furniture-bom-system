@@ -1,0 +1,179 @@
+{
+  "\\components\\accounting\\AccountLedger.js": [
+    "USD"
+  ],
+  "\\components\\accounting\\BalanceSheet.js": [
+    "USD"
+  ],
+  "\\components\\accounting\\BankReconciliation.js": [
+    "v ?",
+    "USD"
+  ],
+  "\\components\\accounting\\CashFlow.js": [
+    "USD"
+  ],
+  "\\components\\accounting\\Invoices.js": [
+    "v ?",
+    "VOID",
+    "USD"
+  ],
+  "\\components\\accounting\\LedgerSummary.js": [
+    "USD"
+  ],
+  "\\components\\accounting\\ManualJournal.js": [
+    "USD"
+  ],
+  "\\components\\accounting\\Payments.js": [
+    "v ?",
+    "VOID",
+    "USD"
+  ],
+  "\\components\\accounting\\Periods.js": [
+    "v ?",
+    "OPEN",
+    "USD",
+    "EUR",
+    "GBP",
+    "JPY"
+  ],
+  "\\components\\accounting\\ProfitLoss.js": [
+    "USD"
+  ],
+  "\\components\\accounting\\SalesInvoices.js": [
+    "v ?",
+    "USD",
+    "VOID"
+  ],
+  "\\components\\accounting\\Settings.js": [
+    "USD",
+    "EUR",
+    "GBP"
+  ],
+  "\\components\\accounting\\TrialBalance.js": [
+    "USD"
+  ],
+  "\\components\\Accounting.js": [
+    ": ctxEntry ?"
+  ],
+  "\\components\\AuditLogs.js": [
+    "ip ?"
+  ],
+  "\\components\\boms\\BOMOperations.js": [
+    "v ?"
+  ],
+  "\\components\\boms\\BOMsColumns.js": [
+    "text ||",
+    "View",
+    "Edit",
+    "Export PDF",
+    "Version History",
+    "Duplicate",
+    "Delete this BOM?",
+    "Delete",
+    "Image",
+    "Name",
+    "Description",
+    "Version",
+    "Items",
+    "Total Cost",
+    "Updated",
+    "Actions"
+  ],
+  "\\components\\BOMVersioning.js": [
+    ": entry.change_type === 'update' ?",
+    ": entry.change_type === 'delete' ?"
+  ],
+  "\\components\\common\\ResponsiveTable.js": [
+    ", onEdit &&",
+    ", onDelete &&"
+  ],
+  "\\components\\CostVarianceTracker.js": [
+    "5 ? '#ff4d4f' : overallVariance"
+  ],
+  "\\components\\Customers.js": [
+    "email ?",
+    ": customerOrders.length === 0 ?"
+  ],
+  "\\components\\Dashboard.js": [
+    "= r.min && cost",
+    "0 && chartsReady && Charts.Line ?",
+    "0 && chartsReady && Charts.Pie ?"
+  ],
+  "\\components\\ExportManager.js": [
+    "PDF"
+  ],
+  "\\components\\Inventory.js": [
+    "record.status === 'ACTIVE' &&"
+  ],
+  "\\components\\Maintenance.js": [
+    "r.machine_name ?"
+  ],
+  "\\components\\materials\\MaterialsColumns.js": [
+    "text ||",
+    "Image",
+    "Name",
+    "SKU",
+    "Category",
+    "Quantity",
+    "Cost/Unit",
+    "Total Value",
+    "Reorder Point",
+    "Actions"
+  ],
+  "\\components\\Materials.js": [
+    "text ?"
+  ],
+  "\\components\\PriceHistory.js": [
+    "0 ? '#52c41a' : change",
+    "&nbsp;",
+    "0 ? '#52c41a' : stats.priceChange"
+  ],
+  "\\components\\PrintTemplatesDesigner.js": [
+    "SKU"
+  ],
+  "\\components\\ProductionDashboard.jsx": [
+    "record.isRecommended ?"
+  ],
+  "\\components\\ProfileModal.js": [
+    ", editing ?"
+  ],
+  "\\components\\Purchasing.js": [
+    "Regards,",
+    "Number(it.approved_qty || 0)",
+    "Remove",
+    "Add Item",
+    "Create Purchase Request",
+    "Department",
+    "Notes",
+    "Material ID",
+    "Requested Qty",
+    "Unit",
+    "Remarks",
+    "Create Purchase Order",
+    "Supplier ID",
+    "Ordered Qty",
+    "Price"
+  ],
+  "\\components\\Quotations.js": [
+    "BOM"
+  ],
+  "\\components\\Requisitions.js": [
+    "Number(it.approved_qty || 0)"
+  ],
+  "\\components\\SalesInvoices.js": [
+    "BOM"
+  ],
+  "\\components\\SettingsModal.js": [
+    ": cacheStats ?"
+  ],
+  "\\components\\WarrantyClaims.js": [
+    "t ?"
+  ],
+  "\\components\\WorkOrders.js": [
+    "text ?"
+  ],
+  "\\components\\__tests__\\ECOEditor.test.js": [
+    "ECO 1",
+    "Test ECO Description"
+  ]
+}

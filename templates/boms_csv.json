@@ -1,0 +1,19 @@
+{
+  "name": "BOMs Export",
+  "description": "Standard BOMs list with all components",
+  "type": "boms",
+  "format": "csv",
+  "headers": [
+    "BOM ID", "BOM Name", "Version", "Status", "Component ID", "Component Name", 
+    "Quantity", "Unit", "Cost per Unit", "Total Cost", "Category", "Supplier"
+  ],
+  "fields": [
+    "bom_id", "bom_name", "version", "status", "component_id", "component_name",
+    "quantity", "unit", "cost_per_unit", "total_cost", "category", "supplier"
+  ],
+  "formatting": {
+    "currency": ["cost_per_unit", "total_cost"],
+    "number": ["quantity", "version"],
+    "date": ["created_at", "updated_at"]
+  }
+}
