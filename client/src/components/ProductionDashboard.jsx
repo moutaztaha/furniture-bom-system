@@ -1,12 +1,12 @@
 import React, { useState, useEffect, Suspense, useMemo, useCallback, useRef } from 'react';
-import { Card, Row, Col, Statistic, Button, Table, Tag, Space, Modal, Form, InputNumber, Select, Input, message, Checkbox, Radio, Tabs, Popconfirm, Dropdown, Spin } from 'antd';
+import { Alert, Card, Row, Col, Statistic, Button, Table, Tag, Space, Modal, Form, InputNumber, Select, Input, message, Checkbox, Radio, Tabs, Popconfirm, Dropdown, Spin } from 'antd';
 import { DashboardOutlined, ToolOutlined, CalendarOutlined, CheckCircleOutlined, PlusOutlined, EditOutlined, DeleteOutlined, CopyOutlined, DownOutlined, EyeOutlined } from '@ant-design/icons';
 import api from '../services/api';
 import { useLocalization } from '../context/LocalizationContext';
+import TemplateManager from './TemplateManager';
 const {
   Option
 } = Select;
-import TemplateManager from './TemplateManager';
 const Cabinet3DViewer = React.lazy(() => import('./Cabinet3DViewer'));
 const ProductionDashboard = () => {
   const {

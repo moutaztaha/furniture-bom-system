@@ -10,6 +10,7 @@ const {
 const {
   TextArea
 } = Input;
+const DEFECT_TYPES = ['SCRATCH', 'DENT', 'CRACK', 'DIMENSIONAL', 'PAINT', 'MISSING_PART', 'OTHER'];
 const {
   Title,
   Text

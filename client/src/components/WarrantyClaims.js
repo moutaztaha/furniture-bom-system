@@ -10,6 +10,7 @@ const {
 const {
   TextArea
 } = Input;
+const ISSUE_TYPES = ['DAMAGED', 'DEFECTIVE', 'MISSING_PARTS', 'ASSEMBLY', 'OTHER'];
 const {
   Title,
   Text

@@ -8,7 +8,8 @@ import { useLocalization } from '../context/LocalizationContext';
 import jsPDF from 'jspdf';
 import autoTable from 'jspdf-autotable';
 const {
-  Title
+  Title,
+  Text
 } = Typography;
 const EmployeesTab = () => {
   const {

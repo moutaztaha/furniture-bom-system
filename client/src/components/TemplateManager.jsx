@@ -2,10 +2,10 @@ import { useLocalization } from "../context/LocalizationContext";
 import React, { useState, useEffect } from 'react';
 import { Modal, Form, Input, Button, Table, Space, message, InputNumber, Divider, Card, Popconfirm, Tag, Alert, Upload, Switch } from 'antd';
 import { PlusOutlined, DeleteOutlined, SaveOutlined, EditOutlined, ExclamationCircleOutlined, UploadOutlined, InboxOutlined } from '@ant-design/icons';
+import api from '../services/api';
 const {
   Dragger
 } = Upload;
-import api from '../services/api';
 const TemplateManager = ({
   open,
   onClose,
