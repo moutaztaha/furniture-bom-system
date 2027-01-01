@@ -839,6 +839,16 @@ const BOMs = () => {
     }
   };
 
+  const fetchBomItems = async bomId => {
+    try {
+      const response = await bomsAPI.getItems(bomId);
+      setBomItems(Array.isArray(response.data) ? response.data : []);
+    } catch (error) {
+      console.error('Error fetching BOM items:', error);
+      message.error('Failed to refresh BOM items');
+    }
+  };
+
   // Fetch materials and categories
   const fetchMaterials = async () => {
     try {
